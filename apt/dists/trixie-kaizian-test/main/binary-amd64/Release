@@ -1,0 +1,6 @@
+Archive: trixie-kaizian-test
+Component: main
+Origin: Kaizian
+Label: Kaizian Test
+Architecture: amd64
+Description: Kaizian packages for Debian 13 (test)

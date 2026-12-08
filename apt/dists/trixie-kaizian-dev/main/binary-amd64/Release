@@ -1,0 +1,6 @@
+Archive: trixie-kaizian-dev
+Component: main
+Origin: Kaizian
+Label: Kaizian Dev
+Architecture: amd64
+Description: Kaizian packages for Debian 13 (dev)

@@ -1,0 +1,6 @@
+Archive: trixie-kaizian-security
+Component: main
+Origin: Kaizian
+Label: Kaizian Security
+Architecture: amd64
+Description: Kaizian packages for Debian 13 (security)

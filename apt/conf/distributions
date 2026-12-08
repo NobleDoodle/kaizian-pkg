@@ -1,0 +1,32 @@
+Origin: Kaizian
+Label: Kaizian Dev
+Suite: trixie-kaizian-dev
+Codename: trixie-kaizian-dev
+Architectures: amd64
+Components: main
+Description: Kaizian packages for Debian 13 (dev)
+
+Origin: Kaizian
+Label: Kaizian Test
+Suite: trixie-kaizian-test
+Codename: trixie-kaizian-test
+Architectures: amd64
+Components: main
+Description: Kaizian packages for Debian 13 (test)
+
+Origin: Kaizian
+Label: Kaizian Stable
+Suite: trixie-kaizian-stable
+Codename: trixie-kaizian-stable
+Architectures: amd64
+Components: main
+Description: Kaizian packages for Debian 13 (stable)
+
+Origin: Kaizian
+Label: Kaizian Security
+Suite: trixie-kaizian-security
+Codename: trixie-kaizian-security
+Architectures: amd64
+Components: main
+Description: Kaizian packages for Debian 13 (security)
+
