@@ -6,7 +6,7 @@ Label: Kaizian Dev
 Suite: trixie-kaizian-dev
 Codename: trixie-kaizian-dev
 Acquire-By-Hash: yes
-Date: Tue, 08 Dec 2026 23:16:47 UTC
+Date: Tue, 08 Dec 2026 23:31:29 UTC
 Architectures: amd64
 Components: main
 Description: Kaizian packages for Debian 13 (dev)
@@ -24,8 +24,8 @@ SHA256:
  0d6c0b7b0e4fe62194059a1e6b698f530e2b654734b1db71bf59d8b4e74aa56f 149 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQT+5DfMZMJlZ6UsxJj72p3C6LHFPAUCaxiP9wAKCRD72p3C6LHF
-PJI6AP4nqLCoMZlMbZWH+UoB/cViji5NpWSL/Si+JQpxF1xWgQD8DJ3KKCGA129J
-83rgJi3d2S8a5oIpLpGdnYXUPSjIKgs=
-=8va7
+iHUEARYKAB0WIQT+5DfMZMJlZ6UsxJj72p3C6LHFPAUCaxiTcwAKCRD72p3C6LHF
+PKeiAQDw7IdAZ7qRgxj1zORo5P68gdUs7CdGAYQBfmMTiIWrngEAv9DTw6r+01Ac
+Y6KG5xLRUnv1VWCkHhjiqJe8Yoo9iwM=
+=90Ra
 -----END PGP SIGNATURE-----
