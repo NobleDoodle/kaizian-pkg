@@ -20,23 +20,23 @@ Kaizian-Build-Branch: dev
 Kaizian-Git-Commit: a7182fddf052f082edc146f875845d15e5a2fa09
 
 Package: kaizian-hyprbars
-Version: 0.55.2+git20260512.3aa21f2-1kaizian1~deb13
+Version: 0.55.2+git20260512.3aa21f2-1kaizian2~deb13
 Architecture: amd64
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 376
 Depends: hyprland (= 0.55.2+ds-1~bpo13+1), hyprland-abi-ff3b2cb, libc6 (>= 2.14), libgcc-s1 (>= 4.3), libhyprlang2 (>= 0.6.8), libhyprutils12 (>= 0.13.1), liblua5.4-0 (>= 5.4.6), libstdc++6 (>= 13)
 Conflicts: hyprland-plugin-hyprbars
 Replaces: hyprland-plugin-hyprbars
-Provides: hyprland-plugin-hyprbars (= 0.55.2+git20260512.3aa21f2-1kaizian1~deb13)
+Provides: hyprland-plugin-hyprbars (= 0.55.2+git20260512.3aa21f2-1kaizian2~deb13)
 Multi-Arch: same
 Homepage: https://github.com/hyprwm/hyprland-plugins
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-hyprbars/kaizian-hyprbars_0.55.2+git20260512.3aa21f2-1kaizian1~deb13_amd64.deb
-Size: 103976
-SHA256: 81778775f8eb5220be0acf97b031c55a55d20d9eb15b1507498886f15503af24
-SHA1: 57e32285e0f2e32dbc61fb143bbbe38535e1abfa
-MD5sum: 516656fd55ee17d87857ec6709be2128
+Filename: pool/main/k/kaizian-hyprbars/kaizian-hyprbars_0.55.2+git20260512.3aa21f2-1kaizian2~deb13_amd64.deb
+Size: 103924
+SHA256: 7066acce676dc7a77942778cad57cb19fe8a737a954675cbb38ebdead44ed145
+SHA1: c2e823cad762cb6e7cf45f13f58083742df64b43
+MD5sum: bea45942e5c8bb5cac696a89c5ec3671
 Description: window title bars for Hyprland, matched to Debian's build
  The hyprbars plugin draws a title bar with configurable buttons on windows.
  .
@@ -44,6 +44,6 @@ Description: window title bars for Hyprland, matched to Debian's build
  depends on the one hyprland version in trixie-backports it was built for:
  apt holds hyprland back until the matching plugin is available.
 Kaizian-Build-Branch: dev
-Kaizian-Git-Commit: a7182fddf052f082edc146f875845d15e5a2fa09
+Kaizian-Git-Commit: 3cd9461d1152c85fb64e0f0918752b46a1ce1503
 Kaizian-Hyprland-Abi: 39d7e209c79d451efab1b21151d5938289da838d_aq_0.11_hu_0.13_hg_0.5_hc_0.1_hlg_0.6
 
