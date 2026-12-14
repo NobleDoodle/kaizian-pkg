@@ -3,7 +3,7 @@ Label: Kaizian Security
 Suite: trixie-kaizian-security
 Codename: trixie-kaizian-security
 Acquire-By-Hash: yes
-Date: Mon, 14 Dec 2026 01:57:58 UTC
+Date: Mon, 14 Dec 2026 02:06:50 UTC
 Architectures: amd64
 Components: main
 Description: Kaizian packages for Debian 13 (security)
