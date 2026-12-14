@@ -3,19 +3,19 @@ Label: Kaizian Stable
 Suite: trixie-kaizian-stable
 Codename: trixie-kaizian-stable
 Acquire-By-Hash: yes
-Date: Mon, 14 Dec 2026 02:06:50 UTC
+Date: Mon, 14 Dec 2026 02:08:38 UTC
 Architectures: amd64
 Components: main
 Description: Kaizian packages for Debian 13 (stable)
 MD5Sum:
- d61e13f3859758bad79056a4bf3aa140 2352 main/binary-amd64/Packages
- ededf708501ed962f9d183af00d9e204 1146 main/binary-amd64/Packages.gz
+ f91c0de96cf1df9a245f7aef746b88a7 24238 main/binary-amd64/Packages
+ 254b1d644754f1c342d39426fa2eaecf 5981 main/binary-amd64/Packages.gz
  b764956b4e3d31741013b1183c03ffc1 158 main/binary-amd64/Release
 SHA1:
- 74f370c636654497ee5a0029b99951f4098ca55b 2352 main/binary-amd64/Packages
- 282b6da0b214d704246d62b74d4c889629f2ec8b 1146 main/binary-amd64/Packages.gz
+ 317127dc173910658bbaa27c1711e0c511d3686a 24238 main/binary-amd64/Packages
+ 23c6a831962fbc0259a1aeda794e9c43349cb3b6 5981 main/binary-amd64/Packages.gz
  81d9d8e223419f1fd7c939b34119a652d3112ad7 158 main/binary-amd64/Release
 SHA256:
- e837bd80c99533ac1c52a0a34b951211043edd077d9f9f76fccfbdfd9aae5234 2352 main/binary-amd64/Packages
- 608baeab45e6ac973d3e7affc80d522f60d99c4ef5012f5fab03a85414e70541 1146 main/binary-amd64/Packages.gz
+ c54b042604205621ffae0fd4a380b734d95c1856f44487f3294c8698f5c0dda7 24238 main/binary-amd64/Packages
+ 67c8093c8ba07766081e7493423b7a55daaea26c23ea831e18a8a8231507f39a 5981 main/binary-amd64/Packages.gz
  81b64794a507e3ddf7b9c56861a774b0079a9fc9766e44dff9886f2f0f22df19 158 main/binary-amd64/Release
