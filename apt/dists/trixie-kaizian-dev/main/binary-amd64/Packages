@@ -150,6 +150,24 @@ MD5sum: cb9889ecffede59a903e84aef2adaf60
 Description: Disk usage viewer (follows the desktop theme)
  Built for Debian 13 by Kaizian's extras/build.sh from the pinned upstream release.
 
+Package: kaizian-emacs
+Version: 1.10.1+kaizian.1-0kaizian1
+Architecture: all
+Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
+Installed-Size: 42
+Kaizian-Git-Commit: e3d3974cbbb22864b3517f7afdd08af383daa3de
+Kaizian-Git-Branch: dev
+Kaizian-Extras-Piece: kaizian-emacs
+Priority: optional
+Section: editors
+Filename: pool/main/k/kaizian-emacs/kaizian-emacs_1.10.1+kaizian.1-0kaizian1_all.deb
+Size: 13228
+SHA256: 2a68ff672c119f080dff579c4bc92b0dc74dd6a7b584d91aa629233ed6b79646
+SHA1: fcc314412453e6465088df861678818abdc12663
+MD5sum: 9b5d7f10d20b2bf8447cb216139c954d
+Description: Emacs in the desktop's theme and font (config and scripts)
+ Built for Debian 13 by Kaizian's extras/build.sh from the pinned upstream release.
+
 Package: kaizian-hyprbars
 Version: 0.55.2+git20260512.3aa21f2-1kaizian3~deb13
 Architecture: amd64
@@ -270,6 +288,25 @@ SHA256: ce95e5c0550918309f085d7ee06355448baea917ee67f752c065b1ff5b1b0f34
 SHA1: 25f62818a97bd0fb0611045f12a602910f583ae4
 MD5sum: 5e029bfaa5656ec348e596cf036a735f
 Description: Distraction-free writing app
+ Built for Debian 13 by Kaizian's extras/build.sh from the pinned upstream release.
+
+Package: kaizian-zed
+Version: 2.3.0+kaizian.3-0kaizian1
+Architecture: all
+Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
+Installed-Size: 59
+Depends: jq, perl
+Kaizian-Git-Commit: e3d3974cbbb22864b3517f7afdd08af383daa3de
+Kaizian-Git-Branch: dev
+Kaizian-Extras-Piece: kaizian-zed
+Priority: optional
+Section: editors
+Filename: pool/main/k/kaizian-zed/kaizian-zed_2.3.0+kaizian.3-0kaizian1_all.deb
+Size: 12396
+SHA256: 2caf68d47754c44b893176facb8f2a7ce32c5a6eaf4a61862b97e8a9f67fe308
+SHA1: 8fd0619fe39a050ff0ee5ee72515fba18edaf113
+MD5sum: ccf6185244feb967b6a72a6ebd85551c
+Description: Zed in the desktop's theme and font (scripts only)
  Built for Debian 13 by Kaizian's extras/build.sh from the pinned upstream release.
 
 Package: qtengine
