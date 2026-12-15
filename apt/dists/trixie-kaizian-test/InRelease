@@ -6,7 +6,7 @@ Label: Kaizian Test
 Suite: trixie-kaizian-test
 Codename: trixie-kaizian-test
 Acquire-By-Hash: yes
-Date: Mon, 14 Dec 2026 23:01:19 UTC
+Date: Tue, 15 Dec 2026 03:54:16 UTC
 Architectures: amd64
 Components: main
 Description: Kaizian packages for Debian 13 (test)
@@ -24,8 +24,8 @@ SHA256:
  2f8c5ac3886b0071071d5f077548bee4fd09c449e5bc172c2896e171106148ab 152 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQT+5DfMZMJlZ6UsxJj72p3C6LHFPAUCayB1lQAKCRD72p3C6LHF
-PLPUAQDdoL+/d69eKYLyALieYzqLmPIOYp2fjFrPHcfXjgqGewEA/L6rhdIF9DfR
-prx3m6lHG2A4dMqDmLhF/UCGAgKSigU=
-=cwDU
+iHUEARYKAB0WIQT+5DfMZMJlZ6UsxJj72p3C6LHFPAUCayC6GgAKCRD72p3C6LHF
+PNTiAP99QFW3GOFeMBwNhXBMASr8uSENbLPyIzzOCZuohNJq7gEAlo3esYxoqZnu
+PoAoylkxq84GdMa66WlGNZ/54VgTsQc=
+=VgPO
 -----END PGP SIGNATURE-----

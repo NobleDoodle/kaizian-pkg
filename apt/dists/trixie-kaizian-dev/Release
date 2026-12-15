@@ -3,19 +3,19 @@ Label: Kaizian Dev
 Suite: trixie-kaizian-dev
 Codename: trixie-kaizian-dev
 Acquire-By-Hash: yes
-Date: Mon, 14 Dec 2026 23:01:24 UTC
+Date: Tue, 15 Dec 2026 03:54:21 UTC
 Architectures: amd64
 Components: main
 Description: Kaizian packages for Debian 13 (dev)
 MD5Sum:
- d662712144b830e8db97fbbb8f863ae1 63361 main/binary-amd64/Packages
- e5f28042e6121094f7dba20f820d5e61 14299 main/binary-amd64/Packages.gz
+ 6d2a4da2706047037a954de769c7ba31 63361 main/binary-amd64/Packages
+ 36e61391d51535c9d1bc91d139c344cd 14380 main/binary-amd64/Packages.gz
  210cc2d4103ed2bdab0c08faa6ef2e67 149 main/binary-amd64/Release
 SHA1:
- ade6d4d842759ca561f68d110efb1b4cd749ee67 63361 main/binary-amd64/Packages
- 0dc8c5446bad4e505965e9e7608d7d1b0458c0ef 14299 main/binary-amd64/Packages.gz
+ 144b62f7e79894c4275c690ac75b575d98a16387 63361 main/binary-amd64/Packages
+ 1db3a07d7d72bbdb5e8b7add38bb2c946da33bcd 14380 main/binary-amd64/Packages.gz
  8fa49d2d5127c6bab75ab7cd42bb6630e8a84917 149 main/binary-amd64/Release
 SHA256:
- 6bf469971b4af7fe921b5f5563686446c37f6d8ab0c2dd3976910ebe187ebb93 63361 main/binary-amd64/Packages
- 659aa2f45bbd6d267be724d68a691d8b227fa2ba165c1aa7bfa593d23088bf5e 14299 main/binary-amd64/Packages.gz
+ 20579062ff6d07e02c23987dbff3c544b30ee86e6d9f73c4d30f9d36d91b076f 63361 main/binary-amd64/Packages
+ 44d18fe804fb6c4319e5e97d2bc608b8ab9fc9c912615d822a91545f0aa31fec 14380 main/binary-amd64/Packages.gz
  0d6c0b7b0e4fe62194059a1e6b698f530e2b654734b1db71bf59d8b4e74aa56f 149 main/binary-amd64/Release

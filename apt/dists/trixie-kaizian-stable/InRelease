@@ -6,7 +6,7 @@ Label: Kaizian Stable
 Suite: trixie-kaizian-stable
 Codename: trixie-kaizian-stable
 Acquire-By-Hash: yes
-Date: Mon, 14 Dec 2026 23:01:19 UTC
+Date: Tue, 15 Dec 2026 03:54:16 UTC
 Architectures: amd64
 Components: main
 Description: Kaizian packages for Debian 13 (stable)
@@ -24,8 +24,8 @@ SHA256:
  81b64794a507e3ddf7b9c56861a774b0079a9fc9766e44dff9886f2f0f22df19 158 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQT+5DfMZMJlZ6UsxJj72p3C6LHFPAUCayB1lAAKCRD72p3C6LHF
-PGrkAQDU0GDgq7gquk+JDNTK9OGX864BIDbuPRWOxOi7HG3uxQD/dcWpurDSFAMt
-nxdkDdl+0dISL/CVrGImzkPZKParLQY=
-=dJyt
+iHUEARYKAB0WIQT+5DfMZMJlZ6UsxJj72p3C6LHFPAUCayC6GQAKCRD72p3C6LHF
+PJnWAQDP8nCyPnSSSV0end3TostrhoXfoalNsi/bSkOeBc/ODgD+Pvd3U4wLmAOh
+JeK4ifUfTJERCMovfUE5OGCm+nPLHgM=
+=ZOKD
 -----END PGP SIGNATURE-----
