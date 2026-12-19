@@ -1,0 +1,366 @@
+Package: capitaine-cursors
+Version: 4-0kaizian1
+Architecture: all
+Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
+Installed-Size: 41723
+Kaizian-Git-Commit: 7e09fbbc8147a4d0511f21203386155dbfc4a865
+Kaizian-Git-Branch: dev
+Kaizian-Extras-Piece: capitaine-cursors
+Priority: optional
+Section: x11
+Filename: pool/main/c/capitaine-cursors/capitaine-cursors_4-0kaizian1_all.deb
+Size: 1783760
+SHA256: 4b56d9bac361ff4bb334f09d0ab5099aeaf0ccadbbb843a59f100e3012525d5e
+SHA1: 352c04f4bafa9f47c2ac9d4de0703b116763938d
+MD5sum: 19b8906aafe529a7ad87c5c8898a961d
+Description: Capitaine cursor theme (Kaizian's default cursor)
+ Built for Debian 13 by Kaizian's extras/build.sh from the pinned upstream release.
+
+Package: ferricone
+Version: 1.4.0-0kaizian1
+Architecture: amd64
+Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
+Installed-Size: 210790
+Depends: libacl1, libasound2t64, libasyncns0, libatomic1, libblkid1, libbrotli1, libbsd0, libbz2-1.0, libc6, libcairo-gobject2, libcairo2, libcap2, libcom-err2, libdbus-1-3, libdrm2, libegl1, libexpat1, libffi8, libflac14, libfontconfig1, libfreetype6, libfribidi0, libgbm1, libgcc-s1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0t64, libglvnd0, libglx0, libgmp10, libgnutls30t64, libgomp1, libgpg-error0, libgraphite2-3, libgssapi-krb5-2, libharfbuzz0b, libhogweed6t64, libidn2-0, libjpeg62-turbo, libk5crypto3, libkeyutils1, libkrb5-3, libkrb5support0, liblz4-1, liblzma5, libmd0, libmount1, libmp3lame0, libmpg123-0t64, libnettle8t64, libogg0, libopus0, libp11-kit0, libpcre2-8-0, libpixman-1-0, libpng16-16t64, libpulse0, libsasl2-2, libsecret-1-0, libselinux1, libsharpyuv0, libshout3, libsndfile1, libspeex1, libssl3t64, libstdc++6, libsystemd0, libtasn1-6, libtheora0, libtheoradec1, libtheoraenc1, libtwolame0, libudev1, libunistring5, libva-drm2, libva-x11-2, libva2, libvdpau1, libvorbis0a, libvorbisenc2, libwayland-client0, libwayland-egl1, libwebp7, libx11-6, libx11-xcb1, libxau6, libxcb-composite0, libxcb-dri3-0, libxcb-keysyms1, libxcb-randr0, libxcb-render0, libxcb-shm0, libxcb1, libxcursor1, libxdmcp6, libxext6, libxfixes3, libxi6, libxkbcommon-x11-0, libxkbcommon0, libxml2, libxrender1, libxxhash0, libzstd1, xdg-desktop-portal, zlib1g
+Kaizian-Git-Commit: c55e09e76342d721c1c645874c08d511dae7af5d
+Kaizian-Git-Branch: dev
+Kaizian-Extras-Piece: ferricone
+Priority: optional
+Section: video
+Filename: pool/main/f/ferricone/ferricone_1.4.0-0kaizian1_amd64.deb
+Size: 60994844
+SHA256: 1336d54704fffcd489079c108f4c74ea7117aee054fa8c25bee72315f6d8b87b
+SHA1: 32a627c3cfec44ebb2eb1add199c347a59bd905f
+MD5sum: e54d65d33534fbef90e9f022b6142257
+Description: Media player on libVLC 4 with a redesigned interface and a library (follows the desktop theme)
+ Built for Debian 13 by Kaizian's extras/build.sh from the pinned upstream release.
+
+Package: ghostty
+Version: 1.4.0-0kaizian1
+Architecture: amd64
+Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
+Installed-Size: 66699
+Depends: libadwaita-1-0, libappstream5, libatomic1, libblkid1, libbrotli1, libbz2-1.0, libcairo2, libcairo-gobject2, libcairo-script-interpreter2, libcap2, libcloudproviders0, libcom-err2, libcurl3t64-gnutls, libdatrie1, libdeflate0, libegl1, libepoxy0, libexpat1, libffi8, libfontconfig1, libfreetype6, libfribidi0, libgdk-pixbuf-2.0-0, libglib2.0-0t64, libglvnd0, libgmp10, libgnutls30t64, libgraphene-1.0-0, libgraphite2-3, libgssapi-krb5-2, libgtk-4-1, libgtk4-layer-shell0, libharfbuzz0b, libharfbuzz-subset0, libhogweed6t64, libidn2-0, libjbig0, libjpeg62-turbo, libk5crypto3, libkeyutils1, libkrb5-3, libkrb5support0, libldap2, liblerc4, liblzma5, liblzo2-2, libmount1, libnettle8t64, libnghttp2-14, libnghttp3-9, libngtcp2-16, libngtcp2-crypto-gnutls8, libonig5, libp11-kit0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpixman-1-0, libpng16-16t64, libpsl5t64, librtmp1, libsasl2-2, libselinux1, libsharpyuv0, libssh2-1t64, libssl3t64, libstemmer0d, libsystemd0, libtasn1-6, libthai0, libtiff6, libunistring5, libvulkan1, libwayland-client0, libwayland-egl1, libwebp7, libx11-6, libxau6, libxcb1, libxcb-render0, libxcb-shm0, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxml2, libxmlb2, libxrandr2, libxrender1, libyaml-0-2, libzstd1, zlib1g
+Kaizian-Git-Commit: 7e09fbbc8147a4d0511f21203386155dbfc4a865
+Kaizian-Git-Branch: dev
+Kaizian-Extras-Piece: ghostty
+Priority: optional
+Section: x11
+Filename: pool/main/g/ghostty/ghostty_1.4.0-0kaizian1_amd64.deb
+Size: 23398756
+SHA256: db033beff6e45f142a140e7108e4b2ec731591decf8df24b4024fe908281e6c1
+SHA1: 2e4d3d3a1b8ca9c4421319f2dc09d26f3889d874
+MD5sum: 53eb2a8f847ad9e0a25760ab9cc67e5f
+Description: Fast, native, feature-rich terminal emulator (Kaizian's default)
+ Built for Debian 13 by Kaizian's extras/build.sh from the pinned upstream release.
+
+Package: gpu-screen-recorder
+Version: 6.2.1-0kaizian1
+Architecture: amd64
+Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
+Installed-Size: 766
+Depends: libaom3, libasound2t64, libass9, libasyncns0, libatomic1, libavcodec61, libavfilter10, libavformat61, libavutil59, libblas3, libblkid1, libbluray2, libbrotli1, libbs2b0, libbsd0, libbz2-1.0, libcairo2, libcairo-gobject2, libcap2, libcap2-bin, libchromaprint1, libcjson1, libcodec2-1.2, libcom-err2, libdatrie1, libdav1d7, libdbus-1-3, libdrm2, libdvdnav4, libdvdread8t64, libexpat1, libffi8, libfftw3-double3, libflac14, libflite1, libfontconfig1, libfreetype6, libfribidi0, libgdk-pixbuf-2.0-0, libgfortran5, libglib2.0-0t64, libgme0, libgmp10, libgnutls30t64, libgomp1, libgraphite2-3, libgsm1, libgssapi-krb5-2, libharfbuzz0b, libhogweed6t64, libhwy1t64, libidn2-0, libjpeg62-turbo, libjxl0.11, libk5crypto3, libkeyutils1, libkrb5-3, libkrb5support0, liblapack3, liblcms2-2, liblilv-0-0, liblzma5, libmbedcrypto16, libmd0, libmount1, libmp3lame0, libmpg123-0t64, libmysofa1, libnettle8t64, libnorm1t64, libnuma1, libogg0, libopenjp2-7, libopenmpt0t64, libopus0, libp11-kit0, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpgm-5.3-0t64, libpipewire-0.3-0t64, libpixman-1-0, libplacebo349, libpng16-16t64, libpocketsphinx3, libpostproc58, libpulse0, librabbitmq4, librav1e0.7, librist4, librsvg2-2, librubberband2, libsamplerate0, libselinux1, libserd-0-0, libsharpyuv0, libshine3, libsnappy1v5, libsndfile1, libsodium23, libsord-0-0, libsoxr0, libspeex1, libsphinxbase3t64, libsratom-0-0, libsrt1.5-gnutls, libssh-4, libssl3t64, libsvtav1enc2, libswresample5, libswscale8, libsystemd0, libtasn1-6, libthai0, libtheoradec1, libtheoraenc1, libtwolame0, libudfread0, libunibreak6, libunistring5, libva2, libva-drm2, libva-x11-2, libvdpau1, libvidstab1.1, libvorbis0a, libvorbisenc2, libvorbisfile3, libvpl2, libvpx9, libvulkan1, libwayland-client0, libwayland-egl1, libwebp7, libwebpmux3, libx11-6, libx11-xcb1, libx264-164, libx265-215, libxau6, libxcb1, libxcb-dri3-0, libxcb-render0, libxcb-shm0, libxcomposite1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxml2, libxrandr2, libxrender1, libxvidcore4, libzimg2, libzix-0-0, libzmq5, libzstd1, libzvbi0t64, ocl-icd-libopencl1, zlib1g
+Kaizian-Git-Commit: 7e09fbbc8147a4d0511f21203386155dbfc4a865
+Kaizian-Git-Branch: dev
+Kaizian-Extras-Piece: gpu-screen-recorder
+Priority: optional
+Section: video
+Filename: pool/main/g/gpu-screen-recorder/gpu-screen-recorder_6.2.1-0kaizian1_amd64.deb
+Size: 244456
+SHA256: ddc5628d4e91015868c02dd2f858f4d06c98efc7c3f80383c28bbbcf85c6bbab
+SHA1: 23854a45b52835a526584220396e3972392515b3
+MD5sum: 9875df7ca02475093b8c020d6dad0299
+Description: Screen recorder that encodes on the GPU
+ Built for Debian 13 by Kaizian's extras/build.sh from the pinned upstream release.
+
+Package: herdr
+Version: 0.9.5-0kaizian1
+Architecture: amd64
+Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
+Installed-Size: 31150
+Kaizian-Git-Commit: 7e09fbbc8147a4d0511f21203386155dbfc4a865
+Kaizian-Git-Branch: dev
+Kaizian-Extras-Piece: herdr
+Priority: optional
+Section: utils
+Filename: pool/main/h/herdr/herdr_0.9.5-0kaizian1_amd64.deb
+Size: 7285452
+SHA256: 45942129173ca249e222e6bd9907fce543dfaaad3ac7fb0d6e48e3b4b92e5415
+SHA1: d9ce4471bc61771556cf98c00683b8ade6dc991d
+MD5sum: b8436ffcd80b4f5acb9256af2c20c774
+Description: Terminal workspace manager for coding agents
+ Built for Debian 13 by Kaizian's extras/build.sh from the pinned upstream release.
+
+Package: kaizian-aether
+Version: 4.33.0+kaizian.7-0kaizian1
+Architecture: amd64
+Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
+Installed-Size: 20537
+Depends: libabsl20240722, libaom3, libatk1.0-0t64, libatk-bridge2.0-0t64, libatomic1, libatspi2.0-0t64, libavif16, libblkid1, libbrotli1, libbz2-1.0, libcairo2, libcairo-gobject2, libcap2, libcloudproviders0, libcom-err2, libdatrie1, libdav1d7, libdbus-1-3, libdrm2, libegl1, libenchant-2-2, libepoxy0, libevdev2, libexpat1, libffi8, libfontconfig1, libfreetype6, libfribidi0, libgav1-1, libgbm1, libgcrypt20, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0t64, libglvnd0, libglx0, libgpg-error0, libgraphite2-3, libgssapi-krb5-2, libgstreamer1.0-0, libgstreamer-gl1.0-0, libgstreamer-plugins-base1.0-0, libgtk-3-0t64, libgudev-1.0-0, libharfbuzz0b, libharfbuzz-icu0, libhidapi-hidraw0, libhwy1t64, libhyphen0, libicu76, libidn2-0, libjavascriptcoregtk-4.1-0, libjpeg62-turbo, libjxl0.11, libk5crypto3, libkeyutils1, libkrb5-3, libkrb5support0, liblcms2-2, liblzma5, libmanette-0.2-0, libmount1, libnghttp2-14, liborc-0.4-0t64, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre2-8-0, libpixman-1-0, libpng16-16t64, libpsl5t64, librav1e0.7, libseccomp2, libsecret-1-0, libselinux1, libsharpyuv0, libsoup-3.0-0, libsqlite3-0, libsvtav1enc2, libsystemd0, libtasn1-6, libthai0, libudev1, libunistring5, libwayland-client0, libwayland-cursor0, libwayland-egl1, libwayland-server0, libwebkit2gtk-4.1-0, libwebp7, libwebpdemux2, libwebpmux3, libx11-6, libx11-xcb1, libxau6, libxcb1, libxcb-render0, libxcb-shm0, libxcomposite1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxkbcommon0, libxml2, libxrandr2, libxrender1, libxslt1.1, libyuv0, qml6-module-qtquick, zlib1g
+Kaizian-Git-Commit: 38f27d3d22827cd142700a5f576304d1eab304bf
+Kaizian-Git-Branch: dev
+Kaizian-Extras-Piece: kaizian-aether
+Priority: optional
+Section: graphics
+Filename: pool/main/k/kaizian-aether/kaizian-aether_4.33.0+kaizian.7-0kaizian1_amd64.deb
+Size: 12137356
+SHA256: d63a4c47957eec46cc63281326c6dc34212d039a07a5fbf12ec3938694c2f126
+SHA1: 032515d8200cd0fe7a581868df8800751641318c
+MD5sum: 587100c7ca4a6d32f6c63cf30ec8b5d4
+Description: Theme designer for the desktop
+ Built for Debian 13 by Kaizian's extras/build.sh from the pinned upstream release.
+
+Package: kaizian-archive-keyring
+Version: 2026.12-1kaizian1~deb13
+Architecture: all
+Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
+Installed-Size: 10
+Multi-Arch: foreign
+Homepage: https://github.com/NobleDoodle/kaizian
+Priority: optional
+Section: misc
+Filename: pool/main/k/kaizian-archive-keyring/kaizian-archive-keyring_2026.12-1kaizian1~deb13_all.deb
+Size: 2128
+SHA256: d0e5f2ebcde888c9130b0e2ae6efe1f0889cf14465c7538117adc4d5e66ef8cf
+SHA1: 3cdd22ee1ade6f4f878a22fa28797faf582c1063
+MD5sum: 34b16c5c31761206ad10752a28c9755f
+Description: public key of the Kaizian package archive
+ The OpenPGP key apt checks the Kaizian archive with. An apt source uses it by
+ naming /usr/share/keyrings/kaizian-archive-keyring.gpg in Signed-By, so it is
+ trusted for that archive and no other.
+Kaizian-Build-Branch: dev
+Kaizian-Git-Commit: a7182fddf052f082edc146f875845d15e5a2fa09
+
+Package: kaizian-calc
+Version: 0.4.2+kaizian.1-0kaizian1
+Architecture: amd64
+Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
+Installed-Size: 402
+Depends: libatomic1, libb2-1, libblkid1, libbrotli1, libbz2-1.0, libcap2, libcom-err2, libcurl3t64-gnutls, libdbus-1-3, libdouble-conversion3, libduktape207, libegl1, libexpat1, libffi8, libfontconfig1, libfreetype6, libglib2.0-0t64, libglvnd0, libglx0, libgmp10, libgnutls30t64, libgomp1, libgraphite2-3, libgssapi-krb5-2, libharfbuzz0b, libhogweed6t64, libicu76, libidn2-0, libk5crypto3, libkeyutils1, libkrb5-3, libkrb5support0, libldap2, libmd4c0, libmount1, libnettle8t64, libnghttp2-14, libnghttp3-9, libngtcp2-16, libngtcp2-crypto-gnutls8, libopengl0, libp11-kit0, libpcre2-16-0, libpcre2-8-0, libpng16-16t64, libproxy1v5, libpsl5t64, libqt6core6t64, libqt6dbus6, libqt6gui6, libqt6network6, libqt6opengl6, libqt6qml6, libqt6qmlmeta6, libqt6qmlmodels6, libqt6qmlworkerscript6, libqt6quick6, libqt6quickcontrols2-6, libqt6quicktemplates2-6, librtmp1, libsasl2-2, libselinux1, libssh2-1t64, libssl3t64, libsystemd0, libtasn1-6, libunistring5, libx11-6, libxau6, libxcb1, libxdmcp6, libxkbcommon0, libzstd1, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qt6-wayland, zlib1g
+Kaizian-Git-Commit: 7e09fbbc8147a4d0511f21203386155dbfc4a865
+Kaizian-Git-Branch: dev
+Kaizian-Extras-Piece: kaizian-calc
+Priority: optional
+Section: math
+Filename: pool/main/k/kaizian-calc/kaizian-calc_0.4.2+kaizian.1-0kaizian1_amd64.deb
+Size: 137488
+SHA256: 1611e8139bb56d00e2539d62dda8176fd2b572231d3549484b381c41675f3b9d
+SHA1: 3af77a5c4c3a14ccb4149e583ea877fffd1365e4
+MD5sum: 3326f685b4e339f4f7878f74c428cd5b
+Description: Calculator
+ Built for Debian 13 by Kaizian's extras/build.sh from the pinned upstream release.
+
+Package: kaizian-disktree
+Version: 0.11.0+kaizian.1-0kaizian1
+Architecture: amd64
+Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
+Installed-Size: 31998
+Depends: libglvnd0, libvulkan1, libwayland-client0, libxau6, libxcb1, libxcb-xkb1, libxdmcp6, libxkbcommon0, libxkbcommon-x11-0
+Kaizian-Git-Commit: 38f27d3d22827cd142700a5f576304d1eab304bf
+Kaizian-Git-Branch: dev
+Kaizian-Extras-Piece: kaizian-disktree
+Priority: optional
+Section: utils
+Filename: pool/main/k/kaizian-disktree/kaizian-disktree_0.11.0+kaizian.1-0kaizian1_amd64.deb
+Size: 8603688
+SHA256: 650cefd2821a7b353852d51cab2d3ffa8317f2fb5979ccdc13b037238d352541
+SHA1: 9e900efaa853b47e9588a031274f22e5c0e368ab
+MD5sum: cb9889ecffede59a903e84aef2adaf60
+Description: Disk usage viewer (follows the desktop theme)
+ Built for Debian 13 by Kaizian's extras/build.sh from the pinned upstream release.
+
+Package: kaizian-hyprbars
+Version: 0.55.2+git20260512.3aa21f2-1kaizian3~deb13
+Architecture: amd64
+Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
+Installed-Size: 380
+Depends: hyprland (= 0.55.2+ds-1~bpo13+1), hyprland-abi-ff3b2cb, libc6 (>= 2.14), libgcc-s1 (>= 4.3), libhyprlang2 (>= 0.6.8), libhyprutils12 (>= 0.13.1), liblua5.4-0 (>= 5.4.6), libstdc++6 (>= 13)
+Conflicts: hyprland-plugin-hyprbars
+Replaces: hyprland-plugin-hyprbars
+Provides: hyprland-plugin-hyprbars (= 0.55.2+git20260512.3aa21f2-1kaizian3~deb13)
+Multi-Arch: same
+Homepage: https://github.com/hyprwm/hyprland-plugins
+Priority: optional
+Section: x11
+Filename: pool/main/k/kaizian-hyprbars/kaizian-hyprbars_0.55.2+git20260512.3aa21f2-1kaizian3~deb13_amd64.deb
+Size: 106292
+SHA256: de6963ecd5ac6635140024d31189bf507e25497e3c23d3e7aae74e54873231ef
+SHA1: fe7a8adbcbd9685d6e1bd0d92545c66fd7089fdd
+MD5sum: 0aa6bf64c146c83c4dfd8e5f38dcde3f
+Description: window title bars for Hyprland, matched to Debian's build
+ The hyprbars plugin draws a title bar with configurable buttons on windows.
+ .
+ Hyprland only loads plugins built for its exact version, so this package
+ depends on the one hyprland version in trixie-backports it was built for:
+ apt holds hyprland back until the matching plugin is available.
+Kaizian-Build-Branch: dev
+Kaizian-Git-Commit: cb8031da689849719bd1ae6cd6b961514f8dabd9
+Kaizian-Hyprland-Abi: 39d7e209c79d451efab1b21151d5938289da838d_aq_0.11_hu_0.13_hg_0.5_hc_0.1_hlg_0.6
+
+Package: kaizian-localsend-controller
+Version: 2.0.4+kaizian.1-0kaizian1
+Architecture: amd64
+Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
+Installed-Size: 6636
+Kaizian-Git-Commit: 7e09fbbc8147a4d0511f21203386155dbfc4a865
+Kaizian-Git-Branch: dev
+Kaizian-Extras-Piece: localsend-controller
+Priority: optional
+Section: net
+Filename: pool/main/k/kaizian-localsend-controller/kaizian-localsend-controller_2.0.4+kaizian.1-0kaizian1_amd64.deb
+Size: 2239812
+SHA256: a2befcb9a2dd12ba052be4028b659e317c8f29201499a279b065abd2c5857b05
+SHA1: 82c73fd6b1b9de8850c4662675b3a0e62bf3a7d8
+MD5sum: 514262ec4b2cd66d3d570e6139a48979
+Description: LocalSend receiver for the LocalSend panel
+ Built for Debian 13 by Kaizian's extras/build.sh from the pinned upstream release.
+
+Package: kaizian-plain
+Version: 0.4.2+kaizian.2-0kaizian1
+Architecture: amd64
+Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
+Installed-Size: 877
+Depends: libatomic1, libb2-1, libblkid1, libbrotli1, libbz2-1.0, libcap2, libcom-err2, libcurl3t64-gnutls, libdbus-1-3, libdouble-conversion3, libduktape207, libegl1, libexpat1, libffi8, libfontconfig1, libfreetype6, libglib2.0-0t64, libglvnd0, libglx0, libgmp10, libgnutls30t64, libgomp1, libgraphite2-3, libgssapi-krb5-2, libharfbuzz0b, libhogweed6t64, libicu76, libidn2-0, libk5crypto3, libkeyutils1, libkrb5-3, libkrb5support0, libldap2, libmd4c0, libmount1, libnettle8t64, libnghttp2-14, libnghttp3-9, libngtcp2-16, libngtcp2-crypto-gnutls8, libopengl0, libp11-kit0, libpcre2-16-0, libpcre2-8-0, libpng16-16t64, libproxy1v5, libpsl5t64, libqt6core6t64, libqt6dbus6, libqt6gui6, libqt6network6, libqt6opengl6, libqt6qml6, libqt6qmlmeta6, libqt6qmlmodels6, libqt6qmlworkerscript6, libqt6quick6, libqt6quickcontrols2-6, libqt6quicktemplates2-6, librtmp1, libsasl2-2, libselinux1, libssh2-1t64, libssl3t64, libsystemd0, libtasn1-6, libunistring5, libx11-6, libxau6, libxcb1, libxdmcp6, libxkbcommon0, libzstd1, qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qt6-wayland, xdg-desktop-portal, zlib1g
+Kaizian-Git-Commit: 38f27d3d22827cd142700a5f576304d1eab304bf
+Kaizian-Git-Branch: dev
+Kaizian-Extras-Piece: plain
+Priority: optional
+Section: editors
+Filename: pool/main/k/kaizian-plain/kaizian-plain_0.4.2+kaizian.2-0kaizian1_amd64.deb
+Size: 258708
+SHA256: 6f13c82f925c6df1e08c0df8f65910aab2a89e57684ce9347a561e1bdf009d35
+SHA1: 17e762873bcbad002071e850b8800bd391bfb854
+MD5sum: a0174acd8ee710260e97a5a70d7f87e3
+Description: Plain text editor (Kaizian's default editor)
+ Built for Debian 13 by Kaizian's extras/build.sh from the pinned upstream release.
+
+Package: kaizian-screensaver
+Version: 1.3.1+kaizian.1-0kaizian1
+Architecture: amd64
+Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
+Installed-Size: 3719
+Depends: libfontconfig1, libwayland-client0, libxkbcommon0
+Kaizian-Git-Commit: 7e09fbbc8147a4d0511f21203386155dbfc4a865
+Kaizian-Git-Branch: dev
+Kaizian-Extras-Piece: kaizian-screensaver
+Priority: optional
+Section: x11
+Filename: pool/main/k/kaizian-screensaver/kaizian-screensaver_1.3.1+kaizian.1-0kaizian1_amd64.deb
+Size: 1083596
+SHA256: 33e1b93a1a7552c7c6757e36d403b06ef866deb484d2b84f8482e58c9be216bb
+SHA1: f31ff77acfef76ea41697ab56dfc97d2897c74ca
+MD5sum: d99742172987f7f4eef4951a38acf0cd
+Description: Terminal screensaver
+ Built for Debian 13 by Kaizian's extras/build.sh from the pinned upstream release.
+
+Package: kaizian-snap
+Version: 1.27.0+kaizian.1-0kaizian1
+Architecture: amd64
+Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
+Installed-Size: 2745
+Depends: libatomic1, libb2-1, libbrotli1, libbz2-1.0, libcap2, libdbus-1-3, libdeflate0, libdouble-conversion3, libegl1, libexpat1, libffi8, libfontconfig1, libfreetype6, libglib2.0-0t64, libglvnd0, libglx0, libgomp1, libgraphite2-3, libharfbuzz0b, libicu76, liblayershellqtinterface6, libmd4c0, libopengl0, libpcre2-16-0, libpcre2-8-0, libpng16-16t64, libqt6core6t64, libqt6dbus6, libqt6gui6, libqt6waylandclient6, libqt6widgets6, libsystemd0, libwayland-client0, libwayland-cursor0, libx11-6, libxau6, libxcb1, libxdmcp6, libxkbcommon0, libzstd1, qt6-wayland, tesseract-ocr, tesseract-ocr-eng, wl-clipboard, xdg-utils, zlib1g
+Kaizian-Git-Commit: 7e09fbbc8147a4d0511f21203386155dbfc4a865
+Kaizian-Git-Branch: dev
+Kaizian-Extras-Piece: kaizian-snap
+Priority: optional
+Section: graphics
+Filename: pool/main/k/kaizian-snap/kaizian-snap_1.27.0+kaizian.1-0kaizian1_amd64.deb
+Size: 905932
+SHA256: afb83eb6852f4d1c370b054e682f6237ef9230b4ac2ee2ebac7cab435734a7f9
+SHA1: 89f33b30a67b30c65118c34a2e38f7b82e4a6e43
+MD5sum: d1b8a26fd232d8fa622332f0e5d73b4d
+Description: Screenshot, annotation and OCR tool
+ Built for Debian 13 by Kaizian's extras/build.sh from the pinned upstream release.
+
+Package: kaizian-write
+Version: 0.7.9+kaizian.1-0kaizian1
+Architecture: amd64
+Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
+Installed-Size: 1296
+Depends: libatomic1, libb2-1, libblkid1, libbrotli1, libbz2-1.0, libcap2, libcom-err2, libcurl3t64-gnutls, libdbus-1-3, libdouble-conversion3, libduktape207, libegl1, libexpat1, libffi8, libfontconfig1, libfreetype6, libglib2.0-0t64, libglvnd0, libglx0, libgmp10, libgnutls30t64, libgomp1, libgraphite2-3, libgssapi-krb5-2, libharfbuzz0b, libhogweed6t64, libicu76, libidn2-0, libk5crypto3, libkeyutils1, libkrb5-3, libkrb5support0, libldap2, libmd4c0, libmount1, libnettle8t64, libnghttp2-14, libnghttp3-9, libngtcp2-16, libngtcp2-crypto-gnutls8, libopengl0, libp11-kit0, libpcre2-16-0, libpcre2-8-0, libpng16-16t64, libproxy1v5, libpsl5t64, libqt6core6t64, libqt6dbus6, libqt6gui6, libqt6network6, libqt6opengl6, libqt6printsupport6, libqt6qml6, libqt6qmlmeta6, libqt6qmlmodels6, libqt6qmlworkerscript6, libqt6quick6, libqt6quickcontrols2-6, libqt6quicktemplates2-6, libqt6widgets6, librtmp1, libsasl2-2, libselinux1, libssh2-1t64, libssl3t64, libsystemd0, libtasn1-6, libunistring5, libx11-6, libxau6, libxcb1, libxdmcp6, libxkbcommon0, libzstd1, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qt6-wayland, zlib1g
+Kaizian-Git-Commit: 7e09fbbc8147a4d0511f21203386155dbfc4a865
+Kaizian-Git-Branch: dev
+Kaizian-Extras-Piece: kaizian-write
+Priority: optional
+Section: editors
+Filename: pool/main/k/kaizian-write/kaizian-write_0.7.9+kaizian.1-0kaizian1_amd64.deb
+Size: 362912
+SHA256: ce95e5c0550918309f085d7ee06355448baea917ee67f752c065b1ff5b1b0f34
+SHA1: 25f62818a97bd0fb0611045f12a602910f583ae4
+MD5sum: 5e029bfaa5656ec348e596cf036a735f
+Description: Distraction-free writing app
+ Built for Debian 13 by Kaizian's extras/build.sh from the pinned upstream release.
+
+Package: qtengine
+Version: 0.2.4-0kaizian1
+Architecture: amd64
+Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
+Installed-Size: 191
+Depends: libatomic1, libb2-1, libblkid1, libbrotli1, libbz2-1.0, libcap2, libcom-err2, libcurl3t64-gnutls, libdbus-1-3, libdouble-conversion3, libduktape207, libegl1, libexpat1, libffi8, libfontconfig1, libfreetype6, libglib2.0-0t64, libglvnd0, libglx0, libgmp10, libgnutls30t64, libgomp1, libgraphite2-3, libgssapi-krb5-2, libharfbuzz0b, libhogweed6t64, libicu76, libidn2-0, libk5crypto3, libkeyutils1, libkf6archive6, libkf6breezeicons6, libkf6colorscheme6, libkf6configcore6, libkf6configgui6, libkf6guiaddons6, libkf6i18n6, libkf6iconthemes6, libkrb5-3, libkrb5support0, libldap2, liblzma5, libmd4c0, libmount1, libnettle8t64, libnghttp2-14, libnghttp3-9, libngtcp2-16, libngtcp2-crypto-gnutls8, libopengl0, libp11-kit0, libpcre2-16-0, libpcre2-8-0, libpng16-16t64, libproxy1v5, libpsl5t64, libqt6core6t64, libqt6dbus6, libqt6gui6, libqt6network6, libqt6opengl6, libqt6qml6, libqt6qmlmeta6, libqt6qmlmodels6, libqt6qmlworkerscript6, libqt6quick6, libqt6quickcontrols2-6, libqt6quicktemplates2-6, libqt6waylandclient6, libqt6widgets6, librtmp1, libsasl2-2, libselinux1, libssh2-1t64, libssl3t64, libsystemd0, libtasn1-6, libunistring5, libwayland-client0, libwayland-cursor0, libx11-6, libxau6, libxcb1, libxdmcp6, libxkbcommon0, libzstd1, zlib1g
+Kaizian-Git-Commit: 7e09fbbc8147a4d0511f21203386155dbfc4a865
+Kaizian-Git-Branch: dev
+Kaizian-Extras-Piece: qtengine
+Priority: optional
+Section: libs
+Filename: pool/main/q/qtengine/qtengine_0.2.4-0kaizian1_amd64.deb
+Size: 42460
+SHA256: 1af6c9b18dacc98718118e878a378585e279ae1d33967d5559fc656a631e212a
+SHA1: 3797273427fd8f0f53cc01eb0305ce113c310403
+MD5sum: b1a3ac4ba820ecc66efee7b185dd7fc6
+Description: Qt platform theme that follows the desktop's colors
+ Built for Debian 13 by Kaizian's extras/build.sh from the pinned upstream release.
+
+Package: ttfx
+Version: 0.5.1-0kaizian1
+Architecture: amd64
+Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
+Installed-Size: 3118
+Kaizian-Git-Commit: 7e09fbbc8147a4d0511f21203386155dbfc4a865
+Kaizian-Git-Branch: dev
+Kaizian-Extras-Piece: ttfx
+Priority: optional
+Section: utils
+Filename: pool/main/t/ttfx/ttfx_0.5.1-0kaizian1_amd64.deb
+Size: 992476
+SHA256: a1037751fa7d23cc6a1a929027b55d508488804ee29c9631569784aeea7f5c01
+SHA1: 1f02b168dfea3857f57256697da08df3860e7462
+MD5sum: 5e314b3a42248eb0f61a55475b36bdfa
+Description: Terminal text effects (lock screen designs)
+ Built for Debian 13 by Kaizian's extras/build.sh from the pinned upstream release.
+
+Package: tzupdate
+Version: 3.1.0-0kaizian1
+Architecture: amd64
+Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
+Installed-Size: 3062
+Kaizian-Git-Commit: 7e09fbbc8147a4d0511f21203386155dbfc4a865
+Kaizian-Git-Branch: dev
+Kaizian-Extras-Piece: tzupdate
+Priority: optional
+Section: admin
+Filename: pool/main/t/tzupdate/tzupdate_3.1.0-0kaizian1_amd64.deb
+Size: 1071432
+SHA256: abbd5d056233baeed68b24b6d544fb25d29e7ac515e5ec3ac1fcf3bbc85ed1b7
+SHA1: 0957286429cbc0bc05280984bd27f2d95bbe304f
+MD5sum: cc5dd6e3e15faffa87c52263a81dfb11
+Description: Set the time zone from the machine's location
+ Built for Debian 13 by Kaizian's extras/build.sh from the pinned upstream release.
+
+Package: xdg-terminal-exec
+Version: 0.14.4-0kaizian1
+Architecture: all
+Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
+Installed-Size: 92
+Kaizian-Git-Commit: 7e09fbbc8147a4d0511f21203386155dbfc4a865
+Kaizian-Git-Branch: dev
+Kaizian-Extras-Piece: xdg-terminal-exec
+Priority: optional
+Section: utils
+Filename: pool/main/x/xdg-terminal-exec/xdg-terminal-exec_0.14.4-0kaizian1_all.deb
+Size: 27340
+SHA256: 2a58f1ca2999e4287bdbebe88ab476fe75dba01ac32cde186106c98da3b7550f
+SHA1: a384fdab4c9d566511415c659b29be2fe5de014d
+MD5sum: c82c736c00f273b45f2dccf42c667044
+Description: Default terminal execution utility (newer than Debian 13's)
+ Built for Debian 13 by Kaizian's extras/build.sh from the pinned upstream release.
+
