@@ -6,7 +6,7 @@ Label: Kaizian Security
 Suite: trixie-kaizian-security
 Codename: trixie-kaizian-security
 Acquire-By-Hash: yes
-Date: Sat, 19 Dec 2026 23:34:58 UTC
+Date: Sun, 20 Dec 2026 23:55:45 UTC
 Architectures: amd64
 Components: main
 Description: Kaizian packages for Debian 13 (security)
@@ -24,8 +24,8 @@ SHA256:
  38d2125cdd12532bd9c77118d04c476ab3beb4de651e0423ac7e3df28d67c8d9 164 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQT+5DfMZMJlZ6UsxJj72p3C6LHFPAUCaycUzwAKCRD72p3C6LHF
-PNDOAQCoKc/S5vg7S5MWqgqNlDha2J/yziOkU6voRugDiAtjigD+KhPrqs39k4oM
-l/2FAgLLjtTZAPaUylY0OojjsMw4ggY=
-=UN5l
+iHUEARYKAB0WIQT+5DfMZMJlZ6UsxJj72p3C6LHFPAUCayhrNQAKCRD72p3C6LHF
+PGJtAP96Mxt6SSKNXrKViBskBwAaH7XRqTlu6hHW8GlbLadiIQD9E8MG4ATTv1V7
+kJLjg3mbZciDqyvICC/YNvTzQwjGjgU=
+=yBNL
 -----END PGP SIGNATURE-----
