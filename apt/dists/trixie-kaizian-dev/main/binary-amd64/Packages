@@ -206,7 +206,7 @@ Description: Kaizian's system commands and package layer
 Kaizian-Git-Commit: 5dd0649559ef6f923408049b438de320d8660655
 
 Package: kaizian-desktop
-Version: 0.1.1~alpha+git20261222184709.6cb8e4a-1kaizian2~deb13
+Version: 0.1.1~alpha+git20261222203234.4f88866-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 60980
@@ -215,18 +215,18 @@ Recommends: kaizian-plugins, brave-origin, plymouth-label
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-desktop/kaizian-desktop_0.1.1~alpha+git20261222184709.6cb8e4a-1kaizian2~deb13_all.deb
-Size: 8347124
-SHA256: e2139e7168af25eb5431c9e9cf9737deec12e918adbbbe1d2b5eea6c13e3d736
-SHA1: 8f1dd19ca4211f8e00d1fb170bbde5a6848c65d0
-MD5sum: c207eb41361f30014a874242d4252de5
+Filename: pool/main/k/kaizian-desktop/kaizian-desktop_0.1.1~alpha+git20261222203234.4f88866-1kaizian2~deb13_all.deb
+Size: 8346120
+SHA256: 81e21817f426935d43f242018a7a8ef01932d9ab2c8867fa1b3883b81c8fde38
+SHA1: a3c27278f38cc19709f7e0d3c8ade8d9d600fe7d
+MD5sum: b81f229fa2f56c37d8f133cbb8f530f4
 Description: Kaizian's Hyprland desktop
  The desktop tree (shell, commands, defaults, migrations), its commands in
  /usr/bin with the old names as links for third-party plugins, fonts, the uwsm
  environment, polkit policies, sudo rules, user units, the boot splash and
  login unit, Brave's repository and policies, and the defaults new accounts
  start from (/etc/skel). Depends on the desktop's Debian package set.
-Kaizian-Git-Commit: 6cb8e4a282678f09e7204dfe802f737e8636d607
+Kaizian-Git-Commit: 4f888664d4a92298cc45ae9a38ece95aa4cc7f59
 
 Package: kaizian-disktree
 Version: 0.11.0+kaizian.1-0kaizian2
@@ -346,26 +346,26 @@ Description: Plain text editor (Kaizian's default editor)
  Built for Debian 13 by Kaizian's extras/build.sh from the pinned upstream release.
 
 Package: kaizian-plugins
-Version: 0.1.1~alpha+git20261222184709.6cb8e4a-1kaizian2~deb13
+Version: 0.1.1~alpha+git20261222203234.4f88866-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
-Installed-Size: 6255
+Installed-Size: 6257
 Depends: init-system-helpers (>= 1.52), kaizian-desktop, kaizian-icon-themes, python3, python3-pil, python3-numpy, python3-plyvel, jq, adwaita-icon-theme, gnome-themes-extra, dconf-cli, git
 Recommends: yaru-theme-icon (>= 26.10)
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-plugins/kaizian-plugins_0.1.1~alpha+git20261222184709.6cb8e4a-1kaizian2~deb13_all.deb
-Size: 3600816
-SHA256: ea20581e89b280d14e190c484a1bec6b2867a621a9dbb3840dbfb34fa1241055
-SHA1: 3fa55d9e79a702012908c40eaa5f571ec54be3e4
-MD5sum: 70c8f64930cb138ecdfb3c4716ed0f92
+Filename: pool/main/k/kaizian-plugins/kaizian-plugins_0.1.1~alpha+git20261222203234.4f88866-1kaizian2~deb13_all.deb
+Size: 3601108
+SHA256: b0870bbddd0bf4cb691298363112828900fec7b90c8058efcb9adb999960c848
+SHA1: b5ab0196e30f08768c97ca40b241fff0414f1792
+MD5sum: 77dbb652752d5eb23fa77b84b2c26457
 Description: Kaizian's default desktop plugins and Theme Sync
  The dock, the lock screen, Workspaces, kaizian-runner, Pocket,
  LocalSend and Theme Sync, put into new accounts (/etc/skel) until the shell
  loads plugins from a system folder; Theme Sync's engine (kaizian-theme-sync) and its
  user service; Lockscreen Settings, the lock screen's explorer as an application.
-Kaizian-Git-Commit: 6cb8e4a282678f09e7204dfe802f737e8636d607
+Kaizian-Git-Commit: 4f888664d4a92298cc45ae9a38ece95aa4cc7f59
 
 Package: kaizian-screensaver
 Version: 1.3.1+kaizian.1-0kaizian2
@@ -386,26 +386,26 @@ Description: Terminal screensaver
  Built for Debian 13 by Kaizian's extras/build.sh from the pinned upstream release.
 
 Package: kaizian-settings
-Version: 0.1.1~alpha+git20261222132237.ffc801e-1kaizian2~deb13
+Version: 0.1.1~alpha+git20261222203736.90e7d37-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
-Installed-Size: 1295
+Installed-Size: 1297
 Depends: quickshell, qml6-module-qtquick, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-window, hyprland, jq, python3
 Recommends: network-manager, bluez, pulseaudio-utils, snapper
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-settings/kaizian-settings_0.1.1~alpha+git20261222132237.ffc801e-1kaizian2~deb13_all.deb
-Size: 281056
-SHA256: 97317972434beec54f16f6c947ea5e1a8b6f62dbda8e29cfa45569e5fddd8f6a
-SHA1: 79257fc4c30c927d76ed3e33be3cd5cfe04dbcc6
-MD5sum: e5a1cfc0cf190b66d535e19e1c1a6eee
+Filename: pool/main/k/kaizian-settings/kaizian-settings_0.1.1~alpha+git20261222203736.90e7d37-1kaizian2~deb13_all.deb
+Size: 281464
+SHA256: f671e4cb3d77949e76c4f5852c8e7ef35816c9ce6b38a35890b18f3c2cbf7075
+SHA1: c0efabbc47d3e02174ed5bc2c9cb5e27c5f67419
+MD5sum: 43cec3c1f7c3085f6184bf859261caac
 Description: Kaizian's Settings application
  One window for appearance, the bar, windows, input, displays, idle, plugins
  and compose keys, run by kaizian-settings with Quickshell (qs -p). It takes
  the theme, fonts and text size from the desktop shell's Commons and Ui
  modules, which it links to, so it needs Kaizian's desktop tree to start.
-Kaizian-Git-Commit: ffc801ef930fe6009fa2571aed7c423854c95459
+Kaizian-Git-Commit: 90e7d377a5445bcd4293268c63bbe11c6961d0dd
 
 Package: kaizian-snap
 Version: 1.27.0+kaizian.1-0kaizian2
