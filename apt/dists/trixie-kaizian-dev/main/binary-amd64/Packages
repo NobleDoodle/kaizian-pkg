@@ -206,7 +206,7 @@ Description: Kaizian's system commands and package layer
 Kaizian-Git-Commit: 4b996aa234a19ee6a091b732b507e50dba186681
 
 Package: kaizian-desktop
-Version: 0.5.0~beta+git20261223130359.0feaa08-1kaizian2~deb13
+Version: 0.5.0~beta+git20261223193935.731eb44-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 61071
@@ -215,18 +215,18 @@ Recommends: kaizian-plugins, brave-origin, plymouth-label
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-desktop/kaizian-desktop_0.5.0~beta+git20261223130359.0feaa08-1kaizian2~deb13_all.deb
-Size: 8366588
-SHA256: 04e524aca6318a4faf0cd1dea102b85741da5e2e2a50bed743229740b99285ee
-SHA1: 157973bb3029d717e03464f1485f62daf1187182
-MD5sum: 64fcebd6e31c53bd125a99269f3b4a23
+Filename: pool/main/k/kaizian-desktop/kaizian-desktop_0.5.0~beta+git20261223193935.731eb44-1kaizian2~deb13_all.deb
+Size: 8367472
+SHA256: d2ac2d5d496040f3f1cc57b5aefb470dfd4143dbad786ba55d29ced74d101ebf
+SHA1: 8976f18b41003d4fbfdba02cc00fe8476372310e
+MD5sum: 3020f20811ee1fc88cf83bd2729a658d
 Description: Kaizian's Hyprland desktop
  The desktop tree (shell, commands, defaults, migrations), its commands in
  /usr/bin with the old names as links for third-party plugins, fonts, the uwsm
  environment, polkit policies, sudo rules, user units, the boot splash and
  login unit, Brave's repository and policies, and the defaults new accounts
  start from (/etc/skel). Depends on the desktop's Debian package set.
-Kaizian-Git-Commit: 0feaa087c241641567dc84b1de179d50b75e4ce1
+Kaizian-Git-Commit: 731eb44b9303900aa42fac4e40d62aed7b3f9960
 
 Package: kaizian-disktree
 Version: 0.11.0+kaizian.1-0kaizian2
@@ -497,25 +497,25 @@ Description: Kaizian's Btrfs snapshots
 Kaizian-Git-Commit: 99a76f0ac8fa6366010c937748bdeb201288a814
 
 Package: kaizian-themes
-Version: 0.5.0~beta+git20261223051428.99a76f0-1kaizian2~deb13
+Version: 0.5.0~beta+git20261223193935.731eb44-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
-Installed-Size: 18541
+Installed-Size: 17518
 Depends: kaizian-wallpapers-b-suite, kaizian-wallpapers-catppuccin, kaizian-wallpapers-catppuccin-latte, kaizian-wallpapers-ethereal, kaizian-wallpapers-everforest, kaizian-wallpapers-flexoki-light, kaizian-wallpapers-gruvbox, kaizian-wallpapers-hackerman, kaizian-wallpapers-jade, kaizian-wallpapers-joyful, kaizian-wallpapers-kaizian, kaizian-wallpapers-kanagawa, kaizian-wallpapers-last-horizon, kaizian-wallpapers-lupine, kaizian-wallpapers-matte-black, kaizian-wallpapers-miasma, kaizian-wallpapers-nord, kaizian-wallpapers-retro-82, kaizian-wallpapers-ristretto, kaizian-wallpapers-rose-pine, kaizian-wallpapers-scotch, kaizian-wallpapers-solitude, kaizian-wallpapers-vantablack, kaizian-wallpapers-verdant, kaizian-wallpapers-white
 Breaks: kaizian-wallpapers-jade-horse, kaizian-wallpapers-lumon, kaizian-wallpapers-starship, kaizian-wallpapers-tokyo-night
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-themes/kaizian-themes_0.5.0~beta+git20261223051428.99a76f0-1kaizian2~deb13_all.deb
-Size: 18741876
-SHA256: 8d656849573d43ed888fd6e53b07823aa14556130311eb2def9d4e233f87c11a
-SHA1: 07cbda177ff60beb03608cd805e311fba46ad115
-MD5sum: 381b90073e7fcdf90c01db7f0dcb3e01
+Filename: pool/main/k/kaizian-themes/kaizian-themes_0.5.0~beta+git20261223193935.731eb44-1kaizian2~deb13_all.deb
+Size: 17709088
+SHA256: 8c802a3b3dc18b41d6d50e234deb7e3528b43f6396da6f98afb4ada691aebb01
+SHA1: 0f733fc0e5268b221ee1992224ea82e374f46236
+MD5sum: 253de592a9a6f0ff477dd0f5a45f96b6
 Description: Kaizian's themes
  Kaizian's themes and the other bundled themes. Each theme's wallpapers are in
  its own kaizian-wallpapers-<theme> package, which this one depends on. Theme
  Sync's icon sets are in kaizian-icon-themes.
-Kaizian-Git-Commit: 99a76f0ac8fa6366010c937748bdeb201288a814
+Kaizian-Git-Commit: 731eb44b9303900aa42fac4e40d62aed7b3f9960
 
 Package: kaizian-wallpapers-b-suite
 Version: 0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13
