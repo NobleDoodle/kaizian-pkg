@@ -87,7 +87,7 @@ Description: Terminal workspace manager for coding agents
  Built for Debian 13 by Kaizian's extras/build.sh from the pinned upstream release.
 
 Package: kaizian
-Version: 0.1.1~alpha+git20261222091005.9c30d7f-1kaizian2~deb13
+Version: 0.5.0~beta+git20261223051428.99a76f0-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 8
@@ -96,15 +96,15 @@ Recommends: kaizian-snapshots, kaizian-boot-limine
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: metapackages
-Filename: pool/main/k/kaizian/kaizian_0.1.1~alpha+git20261222091005.9c30d7f-1kaizian2~deb13_all.deb
-Size: 1624
-SHA256: adce89419332eb4efbe1f93e420689dd812b55c255d2966a154b02bda93845d1
-SHA1: 3bb6308ec93d8ef2571d52f0ccaf278e1c19bd5a
-MD5sum: bfbef92451212bc83775375dfe6c6532
+Filename: pool/main/k/kaizian/kaizian_0.5.0~beta+git20261223051428.99a76f0-1kaizian2~deb13_all.deb
+Size: 1620
+SHA256: 98658cf7a1ee3d0f9fa5a30f2ec3de1ad7a4d2a6862f619742d9310fef5da32c
+SHA1: d9daa3afa0ff94236d562c8b2495cbc1117fc088
+MD5sum: 345dbd2418b27f43172ff08bdfca6226
 Description: Kaizian, a Hyprland desktop on Debian 13 (metapackage)
  Installs Kaizian's system commands, desktop, plugins and themes; snapshots
  and Limine boot are recommended.
-Kaizian-Git-Commit: 9c30d7f25c0ccd4d9fd83b3feff5c09b69c77561
+Kaizian-Git-Commit: 99a76f0ac8fa6366010c937748bdeb201288a814
 
 Package: kaizian-aether
 Version: 4.33.0+kaizian.9-0kaizian2
@@ -145,7 +145,7 @@ Description: public key of the Kaizian package archive
 Kaizian-Git-Commit: 6eb07a4b66f35d519c62a3b863c56da4038cf37c
 
 Package: kaizian-boot-limine
-Version: 0.1.1~alpha+git20261222091005.9c30d7f-1kaizian2~deb13
+Version: 0.5.0~beta+git20261223132026.dd60ca9-1kaizian2~deb13
 Architecture: amd64
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 353
@@ -154,16 +154,16 @@ Recommends: kaizian-snapshots, snapper
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: admin
-Filename: pool/main/k/kaizian-boot-limine/kaizian-boot-limine_0.1.1~alpha+git20261222091005.9c30d7f-1kaizian2~deb13_amd64.deb
-Size: 127132
-SHA256: cceb1b49d611dac6a6d5ff7fd6e746f59e207d701db5d2aa67e6b86d51c6857c
-SHA1: 3818e75eb7eed02f583f0ea16a6e1a98d5378f14
-MD5sum: 9b5fd60393d7f8e7a4d86ffc42c8a105
+Filename: pool/main/k/kaizian-boot-limine/kaizian-boot-limine_0.5.0~beta+git20261223132026.dd60ca9-1kaizian2~deb13_amd64.deb
+Size: 127144
+SHA256: b098f86af62c6cb7da367e5c1da91dae5fa877e55c57ac81a77e7079ac226382
+SHA1: 7888f1d6492132016c9b21b913b461e637911919
+MD5sum: f1855af26e441f79c5d1fa958a41994d
 Description: Limine boot for Kaizian
  Limine's EFI binary (a pinned release), the kernel and initramfs hooks that
  keep the Limine menu current, limine-snapper-sync (snapshots as boot
  entries) and the boot menu's look.
-Kaizian-Git-Commit: 9c30d7f25c0ccd4d9fd83b3feff5c09b69c77561
+Kaizian-Git-Commit: dd60ca9f11ed549fd1c02150adadcd98f777990e
 
 Package: kaizian-calc
 Version: 0.4.2+kaizian.1-0kaizian2
@@ -184,7 +184,7 @@ Description: Calculator
  Built for Debian 13 by Kaizian's extras/build.sh from the pinned upstream release.
 
 Package: kaizian-core
-Version: 0.1.1~alpha+git20261222172308.5dd0649-1kaizian2~deb13
+Version: 0.5.0~beta+git20261223125622.4b996aa-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 208
@@ -193,40 +193,40 @@ Recommends: snapper
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: admin
-Filename: pool/main/k/kaizian-core/kaizian-core_0.1.1~alpha+git20261222172308.5dd0649-1kaizian2~deb13_all.deb
-Size: 93016
-SHA256: ed7555c189fb5db9e590a26df7dacac0e804bfc8c51a513ac326b4036abf2dba
-SHA1: ae217cead44212d9fbd4d1a79070f086eae6c33f
-MD5sum: 25d0e652ef49e35a117dc6ff8d96a4b4
+Filename: pool/main/k/kaizian-core/kaizian-core_0.5.0~beta+git20261223125622.4b996aa-1kaizian2~deb13_all.deb
+Size: 93012
+SHA256: 216a2bc50832bd59daf6dbba5fc1c92ac51a24767477b1819e2d1d8be2606547
+SHA1: ee2110170b1771af904ee7e880dcda5f3f0dcad8
+MD5sum: 2aa92d60e5d8002250a3fe50b8434783
 Description: Kaizian's system commands and package layer
  kaizian-update, kaizian-channel, kaizian-version, kaizian-last-update and
  kaizian-debug; the package layer the menu and desktop commands install through
  (catalog, vendor repositories, release installers); the menu guards; the
  Chromium browser wrapper and its apt hook; Kaizian's apt periodic settings.
-Kaizian-Git-Commit: 5dd0649559ef6f923408049b438de320d8660655
+Kaizian-Git-Commit: 4b996aa234a19ee6a091b732b507e50dba186681
 
 Package: kaizian-desktop
-Version: 0.1.1~alpha+git20261222203234.4f88866-1kaizian2~deb13
+Version: 0.5.0~beta+git20261223130359.0feaa08-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
-Installed-Size: 60980
+Installed-Size: 61071
 Depends: dconf-gsettings-backend | gsettings-backend, init-system-helpers (>= 1.52), adwaita-icon-theme, alsa-utils, avahi-daemon, bash-completion, bat, bluez, bluez-tools, bolt, brightnessctl, btop, build-essential, cmake, crun, cups, cups-filters, cups-pk-helper, curl, ddcutil, docker-buildx, docker-compose, docker.io, dosfstools, exfatprogs, eza, fakeroot, fastfetch, fcitx5, fcitx5-chewing, fcitx5-chinese-addons, fcitx5-frontend-gtk3, fcitx5-frontend-gtk4, fcitx5-frontend-qt6, fcitx5-hangul, fcitx5-mozc, fcitx5-table-extra, fd-find, ffmpeg, ffmpegthumbnailer, fontconfig, fonts-font-awesome, fonts-jetbrains-mono, fonts-noto-cjk, fonts-noto-color-emoji, fonts-noto-core, fonts-noto-mono, fonts-terminus, fzf, gawk, ghostscript, gir1.2-atk-1.0 (>= 2.62.2-1~bpo13+1), git, gnome-disk-utility, gnome-keyring, gnome-themes-extra, greetd (>= 0.10.3-7~bpo13+1), grim, gum, gvfs-backends, hyprland (>= 0.55.2+ds-1~bpo13+1), hyprland-guiutils (>= 0.2.2-1~bpo13+1), hyprpicker (>= 0.4.8-1~bpo13+1), hyprsunset (>= 0.4.0-1~bpo13+1), imagemagick, imv, inetutils-ftp, inetutils-telnet, inotify-tools, inxi, jq, lazygit, less, libatomic1, libcap2-bin, libglib2.0-bin, libmariadb3, libnotify-bin, libnss-mdns, libpq5, libqt6gui6, libsecret-tools, libvips-tools, libyaml-0-2, lua5.1, lua5.4, luarocks, man-db, mpv, network-manager, network-manager-config-connectivity-debian, nodejs, pamixer, papers, plocate, plymouth, podman, power-profiles-daemon, python3-gi, python3-nautilus, python3-poetry-core, qemu-user-binfmt, qml6-module-qt-labs-qmlmodels, qml6-module-qt5compat-graphicaleffects, qml6-module-qtmultimedia, qml6-module-qtqml-models, qml6-module-qtqml-workerscript, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, qml6-module-qtquick-window, qrencode, qt6-base-dev-tools, qt6-image-formats-plugins, qt6-svg-plugins, qt6-wayland, qt6-xdgdesktopportal-platformtheme, quickshell (>= 0.3.0-1~bpo13+1), ripgrep, rtkit, ruby, seatd, slurp, socat, starship, sway, system-config-printer, systemd-coredump, tealdeer, tesseract-ocr, tesseract-ocr-eng, tmux, udisks2, ufw, unzip, upower, uwsm (>= 0.27.3+ds-1~bpo13+1), v4l-utils, vim-tiny, whois, wireless-regdb, wireplumber (>= 0.5.12-1~bpo13+1), wl-clipboard (>= 2.3.0-1~bpo13+1), wtype, x11-xserver-utils, xdg-desktop-portal-gtk, xdg-desktop-portal-hyprland (>= 1.4.1-1~bpo13+1), xdg-terminal-exec (>= 0.14.4), xdg-user-dirs, yt-dlp, zbar-tools, zoxide, dconf-cli, fish, librsvg2-bin, python3, python3-numpy, python3-pil, python3-plyvel, snapper, systemd-oomd, kaizian-core, kaizian-settings, kaizian-welcome, kaizian-themes, sudo, passwd
 Recommends: kaizian-plugins, brave-origin, plymouth-label
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-desktop/kaizian-desktop_0.1.1~alpha+git20261222203234.4f88866-1kaizian2~deb13_all.deb
-Size: 8346120
-SHA256: 81e21817f426935d43f242018a7a8ef01932d9ab2c8867fa1b3883b81c8fde38
-SHA1: a3c27278f38cc19709f7e0d3c8ade8d9d600fe7d
-MD5sum: b81f229fa2f56c37d8f133cbb8f530f4
+Filename: pool/main/k/kaizian-desktop/kaizian-desktop_0.5.0~beta+git20261223130359.0feaa08-1kaizian2~deb13_all.deb
+Size: 8366588
+SHA256: 04e524aca6318a4faf0cd1dea102b85741da5e2e2a50bed743229740b99285ee
+SHA1: 157973bb3029d717e03464f1485f62daf1187182
+MD5sum: 64fcebd6e31c53bd125a99269f3b4a23
 Description: Kaizian's Hyprland desktop
  The desktop tree (shell, commands, defaults, migrations), its commands in
  /usr/bin with the old names as links for third-party plugins, fonts, the uwsm
  environment, polkit policies, sudo rules, user units, the boot splash and
  login unit, Brave's repository and policies, and the defaults new accounts
  start from (/etc/skel). Depends on the desktop's Debian package set.
-Kaizian-Git-Commit: 4f888664d4a92298cc45ae9a38ece95aa4cc7f59
+Kaizian-Git-Commit: 0feaa087c241641567dc84b1de179d50b75e4ce1
 
 Package: kaizian-disktree
 Version: 0.11.0+kaizian.1-0kaizian2
@@ -263,6 +263,29 @@ MD5sum: bc3b4f21d014e5ee89ddf467932673b5
 Description: Emacs in the desktop's theme and font (config and scripts)
  Built for Debian 13 by Kaizian's extras/build.sh from the pinned upstream release.
 
+Package: kaizian-facetimehd-dkms
+Version: 0.7.0.1+git20260620.98b55fd-1kaizian2~deb13
+Architecture: all
+Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
+Installed-Size: 199
+Depends: dkms (>= 2.1.0.0), linux-headers-amd64, make, gcc
+Homepage: https://github.com/patjak/facetimehd
+Priority: optional
+Section: kernel
+Filename: pool/main/k/kaizian-facetimehd-dkms/kaizian-facetimehd-dkms_0.7.0.1+git20260620.98b55fd-1kaizian2~deb13_all.deb
+Size: 37996
+SHA256: 34aaa028729ebb1c9b3bff8801daf73a01d11ad4ebd0583a1723d1d14426ed91
+SHA1: 442e70a8e223d7886709cbcb4fbcff1aef38dcf9
+MD5sum: 5eb3bc98b7148d38996d80d3797c6020
+Description: driver for the Broadcom FaceTime HD camera of Intel Macs (DKMS)
+ The facetimehd driver (patjak/facetimehd) for the PCIe FaceTime HD camera
+ (14e4:1570) of MacBooks from 2013 to 2017, built by DKMS for every kernel.
+ .
+ The camera also needs Apple's firmware, which no package may carry:
+ kaizian-install-camera-facetimehd takes it from Apple's own macOS update
+ and installs this package.
+Kaizian-Git-Commit: dd60ca9f11ed549fd1c02150adadcd98f777990e
+
 Package: kaizian-hyprbars
 Version: 0.55.2+git20260512.3aa21f2-1kaizian8~deb13
 Architecture: amd64
@@ -291,24 +314,24 @@ Kaizian-Git-Commit: 6eb07a4b66f35d519c62a3b863c56da4038cf37c
 Kaizian-Hyprland-Abi: 39d7e209c79d451efab1b21151d5938289da838d_aq_0.11_hu_0.13_hg_0.5_hc_0.1_hlg_0.6
 
 Package: kaizian-icon-themes
-Version: 0.1.1~alpha+git20261222091005.9c30d7f-1kaizian2~deb13
+Version: 0.5.0~beta+git20261223051428.99a76f0-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 830573
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-icon-themes/kaizian-icon-themes_0.1.1~alpha+git20261222091005.9c30d7f-1kaizian2~deb13_all.deb
-Size: 70826308
-SHA256: 753b1e720eca10f854f7484eb5b6607a1c4397f93e34a5cb03fedc86b48fa28b
-SHA1: 3cf2af2c210a396167fcc59924fc40baa7030c4d
-MD5sum: 29b4452ebdafefc8ccb419acb9ee3df7
+Filename: pool/main/k/kaizian-icon-themes/kaizian-icon-themes_0.5.0~beta+git20261223051428.99a76f0-1kaizian2~deb13_all.deb
+Size: 70834544
+SHA256: c2df646958597819a33ada33dc64940a22a58551a5e6e1e48173d30f1afc08f1
+SHA1: c41b67eba3b14dcd85cc016eccbc3d07a9af7a8c
+MD5sum: 89681ecb41d27080a2a3f3fe4e85ae8b
 Description: GTK 3 theme and icon sets for Kaizian's Theme Sync
  adw-gtk3 (GTK 3 apps in the libadwaita look) and the Reversal and WhiteSur
  icon sets in every color Theme Sync maps a theme's accent to, at pinned
  upstream releases. Large and rarely changed, so they are kept apart from
  the themes and the desktop.
-Kaizian-Git-Commit: 9c30d7f25c0ccd4d9fd83b3feff5c09b69c77561
+Kaizian-Git-Commit: 99a76f0ac8fa6366010c937748bdeb201288a814
 
 Package: kaizian-localsend-controller
 Version: 2.0.4+kaizian.git20261219041631.b617fa9-0kaizian2
@@ -326,6 +349,34 @@ SHA1: f3edd6565d7ffafddf030275d18803843a150094
 MD5sum: e4a7839f33d0fb098e593e67eb014f3e
 Description: LocalSend receiver for the LocalSend panel
  Built for Debian 13 by Kaizian's extras/build.sh from the pinned upstream release.
+
+Package: kaizian-macbook8-1-speakers-dkms
+Version: 0.5.0~beta+git20261223052724.a371c33-1kaizian2~deb13
+Architecture: all
+Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
+Installed-Size: 38
+Depends: dkms (>= 2.1.0.0), linux-source-6.12, linux-headers-amd64, patch, xz-utils, make, gcc
+Homepage: https://github.com/NobleDoodle/kaizian
+Priority: optional
+Section: kernel
+Filename: pool/main/k/kaizian-macbook8-1-speakers-dkms/kaizian-macbook8-1-speakers-dkms_0.5.0~beta+git20261223052724.a371c33-1kaizian2~deb13_all.deb
+Size: 8880
+SHA256: 5bd57c7a6138ce96a9f68e0288691d3d5814d88f1e05253da41225fe0c0b80be
+SHA1: c4f0852d84bcef5dfd2a0517962af9baf4275859
+MD5sum: c8b94984f28ba0201e6456e5fab8084f
+Description: internal speakers of the 12-inch MacBook (MacBook8,1)
+ The MacBook8,1's speakers stay silent with Debian's Cirrus Logic CS4208
+ codec driver. DKMS builds that driver from Debian's own kernel source
+ (linux-source-6.12, the version of the running kernel) with a patch that
+ gives the speakers a PCM of their own, and builds it again for every new
+ 6.12 kernel. On that model only, the package also sets the HDA
+ controller's options the patch needs and a WirePlumber rule that names the
+ speakers "MacBook Speakers"; installed on any other machine, it leaves
+ audio as it is (the patch acts on the MacBook8,1's codec alone).
+ .
+ Kaizian installs it by itself on a MacBook8,1; it takes effect at the
+ next boot.
+Kaizian-Git-Commit: a371c33065371447c103ceae4690194acd9b4dc9
 
 Package: kaizian-plain
 Version: 0.4.2+kaizian.2-0kaizian2
@@ -346,7 +397,7 @@ Description: Plain text editor (Kaizian's default editor)
  Built for Debian 13 by Kaizian's extras/build.sh from the pinned upstream release.
 
 Package: kaizian-plugins
-Version: 0.1.1~alpha+git20261222203234.4f88866-1kaizian2~deb13
+Version: 0.5.0~beta+git20261223051428.99a76f0-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 6257
@@ -355,17 +406,17 @@ Recommends: yaru-theme-icon (>= 26.10)
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-plugins/kaizian-plugins_0.1.1~alpha+git20261222203234.4f88866-1kaizian2~deb13_all.deb
-Size: 3601108
-SHA256: b0870bbddd0bf4cb691298363112828900fec7b90c8058efcb9adb999960c848
-SHA1: b5ab0196e30f08768c97ca40b241fff0414f1792
-MD5sum: 77dbb652752d5eb23fa77b84b2c26457
+Filename: pool/main/k/kaizian-plugins/kaizian-plugins_0.5.0~beta+git20261223051428.99a76f0-1kaizian2~deb13_all.deb
+Size: 3601180
+SHA256: f3b1a039f240ce16d4c176876dfc175287b375f3a6618dee52ad987a84133d39
+SHA1: b7161fb8f32e1f514f18f85145dceb65bbe3b280
+MD5sum: d599ff178bdb567cd9416e5fb0c94922
 Description: Kaizian's default desktop plugins and Theme Sync
  The dock, the lock screen, Workspaces, kaizian-runner, Pocket,
  LocalSend and Theme Sync, put into new accounts (/etc/skel) until the shell
  loads plugins from a system folder; Theme Sync's engine (kaizian-theme-sync) and its
  user service; Lockscreen Settings, the lock screen's explorer as an application.
-Kaizian-Git-Commit: 4f888664d4a92298cc45ae9a38ece95aa4cc7f59
+Kaizian-Git-Commit: 99a76f0ac8fa6366010c937748bdeb201288a814
 
 Package: kaizian-screensaver
 Version: 1.3.1+kaizian.1-0kaizian2
@@ -386,7 +437,7 @@ Description: Terminal screensaver
  Built for Debian 13 by Kaizian's extras/build.sh from the pinned upstream release.
 
 Package: kaizian-settings
-Version: 0.1.1~alpha+git20261222203736.90e7d37-1kaizian2~deb13
+Version: 0.5.0~beta+git20261222235751.9caf689-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 1297
@@ -395,17 +446,17 @@ Recommends: network-manager, bluez, pulseaudio-utils, snapper
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-settings/kaizian-settings_0.1.1~alpha+git20261222203736.90e7d37-1kaizian2~deb13_all.deb
-Size: 281464
-SHA256: f671e4cb3d77949e76c4f5852c8e7ef35816c9ce6b38a35890b18f3c2cbf7075
-SHA1: c0efabbc47d3e02174ed5bc2c9cb5e27c5f67419
-MD5sum: 43cec3c1f7c3085f6184bf859261caac
+Filename: pool/main/k/kaizian-settings/kaizian-settings_0.5.0~beta+git20261222235751.9caf689-1kaizian2~deb13_all.deb
+Size: 281404
+SHA256: 234acf4f8a73ae1c8cd9e0e46c39fb0d5bbbe5733169b302a4d7d3ea0bd160d7
+SHA1: 73e2d603055878e155b1c61acfd3f83d07d60fea
+MD5sum: 4b8cc330f9fbf7607cc2c71c63fce018
 Description: Kaizian's Settings application
  One window for appearance, the bar, windows, input, displays, idle, plugins
  and compose keys, run by kaizian-settings with Quickshell (qs -p). It takes
  the theme, fonts and text size from the desktop shell's Commons and Ui
  modules, which it links to, so it needs Kaizian's desktop tree to start.
-Kaizian-Git-Commit: 90e7d377a5445bcd4293268c63bbe11c6961d0dd
+Kaizian-Git-Commit: 9caf6898339b1500ef283aa98a22658274d4796c
 
 Package: kaizian-snap
 Version: 1.27.0+kaizian.1-0kaizian2
@@ -426,7 +477,7 @@ Description: Screenshot, annotation and OCR tool
  Built for Debian 13 by Kaizian's extras/build.sh from the pinned upstream release.
 
 Package: kaizian-snapshots
-Version: 0.1.1~alpha+git20261222091005.9c30d7f-1kaizian2~deb13
+Version: 0.5.0~beta+git20261223051428.99a76f0-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 28
@@ -435,18 +486,18 @@ Recommends: kaizian-boot-limine
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: admin
-Filename: pool/main/k/kaizian-snapshots/kaizian-snapshots_0.1.1~alpha+git20261222091005.9c30d7f-1kaizian2~deb13_all.deb
-Size: 5756
-SHA256: c099cc7f33d500192990b82fedd3e87f66b69c2fa369061d9f2871fdc043f54c
-SHA1: 3721d0c2f86f32a581cd557ec7f77745dde361ea
-MD5sum: c057a21302e3d5322664c3b0294de4ab
+Filename: pool/main/k/kaizian-snapshots/kaizian-snapshots_0.5.0~beta+git20261223051428.99a76f0-1kaizian2~deb13_all.deb
+Size: 5760
+SHA256: 1610a58bd7dd8f2bdcee12da0f9894cc01bbb2467db854d5cb8e729b6506e03b
+SHA1: 2cb2e585012b3725f3d8f9cc2a3c25cf8d617466
+MD5sum: 1098461dd700fd9ff72be6cca5907821
 Description: Kaizian's Btrfs snapshots
  Snapper's configuration for the root subvolume, the apt snapshot hook's
  command, and snapshot and factory restore.
-Kaizian-Git-Commit: 9c30d7f25c0ccd4d9fd83b3feff5c09b69c77561
+Kaizian-Git-Commit: 99a76f0ac8fa6366010c937748bdeb201288a814
 
 Package: kaizian-themes
-Version: 0.1.1~alpha+git20261222172308.5dd0649-1kaizian2~deb13
+Version: 0.5.0~beta+git20261223051428.99a76f0-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 18541
@@ -455,469 +506,469 @@ Breaks: kaizian-wallpapers-jade-horse, kaizian-wallpapers-lumon, kaizian-wallpap
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-themes/kaizian-themes_0.1.1~alpha+git20261222172308.5dd0649-1kaizian2~deb13_all.deb
-Size: 18741884
-SHA256: 623bb4b3c71efcde1449a6bba50a5d3a404b5a2242f4409c8ebff854008c28aa
-SHA1: e87722b1bd327e41927c563a2b930644a583d2a1
-MD5sum: c6bb93ab78907a34b2aabe7b775416ea
+Filename: pool/main/k/kaizian-themes/kaizian-themes_0.5.0~beta+git20261223051428.99a76f0-1kaizian2~deb13_all.deb
+Size: 18741876
+SHA256: 8d656849573d43ed888fd6e53b07823aa14556130311eb2def9d4e233f87c11a
+SHA1: 07cbda177ff60beb03608cd805e311fba46ad115
+MD5sum: 381b90073e7fcdf90c01db7f0dcb3e01
 Description: Kaizian's themes
  Kaizian's themes and the other bundled themes. Each theme's wallpapers are in
  its own kaizian-wallpapers-<theme> package, which this one depends on. Theme
  Sync's icon sets are in kaizian-icon-themes.
-Kaizian-Git-Commit: 5dd0649559ef6f923408049b438de320d8660655
+Kaizian-Git-Commit: 99a76f0ac8fa6366010c937748bdeb201288a814
 
 Package: kaizian-wallpapers-b-suite
-Version: 0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13
+Version: 0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 33055
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-wallpapers-b-suite/kaizian-wallpapers-b-suite_0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
-Size: 33530348
-SHA256: 1b1dc8d0946a12aa3fa5d8d0eddd81decec73b870b397a39aacc57f4759ec702
-SHA1: de03be03dc78b2b8144ba025fe23dd8c20338c52
-MD5sum: 391d07e0edf76ecf4736181909b36aa9
+Filename: pool/main/k/kaizian-wallpapers-b-suite/kaizian-wallpapers-b-suite_0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
+Size: 33530364
+SHA256: 74472b334dcc6213b1203519df256e2ac5d82a13d6dda6b5f59194c6bff6f09e
+SHA1: c167e8a72af0ad6dff41c9209546ca446954944a
+MD5sum: 087ddcea059745838982fe615c19e178
 Description: Wallpapers of Kaizian's b-suite theme
  The wallpapers of the b-suite theme, apart from the theme itself (in
  kaizian-themes), so a changed theme downloads only its own wallpapers.
 Kaizian-Git-Commit: 6eb07a4b66f35d519c62a3b863c56da4038cf37c
 
 Package: kaizian-wallpapers-catppuccin
-Version: 0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13
+Version: 0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 4564
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-wallpapers-catppuccin/kaizian-wallpapers-catppuccin_0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
-Size: 4645196
-SHA256: caa443bbc89ef9d30ea288d9762f2bda084ecf020c36ab215b996d9a4b97a27e
-SHA1: f8f9a26969d5266fbe24a12e449f91173785549b
-MD5sum: 0223aaa8d9a8f75419a76892ffaf470e
+Filename: pool/main/k/kaizian-wallpapers-catppuccin/kaizian-wallpapers-catppuccin_0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
+Size: 4645192
+SHA256: cd0276622ae240963405b497c5a52a5be456a1fb323076e69ffcc4f4f32b54ad
+SHA1: ce48d0a97c1bfb5f571d04f48f000cfb351aabb8
+MD5sum: e251f351f8d1841209e5cab1905c8220
 Description: Wallpapers of Kaizian's catppuccin theme
  The wallpapers of the catppuccin theme, apart from the theme itself (in
  kaizian-themes), so a changed theme downloads only its own wallpapers.
 Kaizian-Git-Commit: 6eb07a4b66f35d519c62a3b863c56da4038cf37c
 
 Package: kaizian-wallpapers-catppuccin-latte
-Version: 0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13
+Version: 0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 16182
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-wallpapers-catppuccin-latte/kaizian-wallpapers-catppuccin-latte_0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
-Size: 16468180
-SHA256: 0d7da3ed565ee90fa4c1c309a8ff725eed53568166de8f04988c4b17d88222f6
-SHA1: 324f94dfb0007ca49bccca99abaf9098a2e5ab45
-MD5sum: d08eecb9a59b2c3b9150d4a0f74dd812
+Filename: pool/main/k/kaizian-wallpapers-catppuccin-latte/kaizian-wallpapers-catppuccin-latte_0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
+Size: 16468184
+SHA256: 7192d4710c5a3d8a3234f3fdabc7a7321129d7068eed5965b6a5be6b9e0c4fb2
+SHA1: b7740c205471080195b79f648282506349190d0c
+MD5sum: b64c57dcd0b3adb36e9f09f9f6ff3288
 Description: Wallpapers of Kaizian's catppuccin-latte theme
  The wallpapers of the catppuccin-latte theme, apart from the theme itself (in
  kaizian-themes), so a changed theme downloads only its own wallpapers.
 Kaizian-Git-Commit: 6eb07a4b66f35d519c62a3b863c56da4038cf37c
 
 Package: kaizian-wallpapers-ethereal
-Version: 0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13
+Version: 0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 8739
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-wallpapers-ethereal/kaizian-wallpapers-ethereal_0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
+Filename: pool/main/k/kaizian-wallpapers-ethereal/kaizian-wallpapers-ethereal_0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
 Size: 8937780
-SHA256: e8bfd7cc8ed66510b2ed0a52fd214f96dcec18e3e1fb2d6be3c548a051d9f6f0
-SHA1: 382ffbbace593debda25231422298d7246a6b52d
-MD5sum: 22b91192b85badb10bb0b430210bf644
+SHA256: 6dea9093e38355f773435ab5aeb15b8a30a0095b3726083fe332820a7f2ee0b3
+SHA1: d07f1b7ffd667629a280bafb77876a94c5c5f91c
+MD5sum: 61965d10e905e44f7eca8455eb49bb11
 Description: Wallpapers of Kaizian's ethereal theme
  The wallpapers of the ethereal theme, apart from the theme itself (in
  kaizian-themes), so a changed theme downloads only its own wallpapers.
 Kaizian-Git-Commit: 6eb07a4b66f35d519c62a3b863c56da4038cf37c
 
 Package: kaizian-wallpapers-everforest
-Version: 0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13
+Version: 0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 5125
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-wallpapers-everforest/kaizian-wallpapers-everforest_0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
+Filename: pool/main/k/kaizian-wallpapers-everforest/kaizian-wallpapers-everforest_0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
 Size: 5236948
-SHA256: 6070aa304ee5dfc4fe1fcc278f6dd77c810ebf5e5bd18bbb4f5cc635f29c049d
-SHA1: 8f418a0d564d61ca294a6060c633bbd180fee0d5
-MD5sum: 6bd24f8d63f3b27da19a2b631d6b95bd
+SHA256: 85ad47ceab7e343e8e58447d54bcdec6ba2225a3e6d61cd6ef18f443a90cae84
+SHA1: 280bb0b12d49714c0714a120b197edc8370c4d55
+MD5sum: a8aeebe2daf71bd8cb8a00b4d908a024
 Description: Wallpapers of Kaizian's everforest theme
  The wallpapers of the everforest theme, apart from the theme itself (in
  kaizian-themes), so a changed theme downloads only its own wallpapers.
 Kaizian-Git-Commit: 6eb07a4b66f35d519c62a3b863c56da4038cf37c
 
 Package: kaizian-wallpapers-flexoki-light
-Version: 0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13
+Version: 0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 14503
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-wallpapers-flexoki-light/kaizian-wallpapers-flexoki-light_0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
-Size: 14841084
-SHA256: 0062707c31b4dbcb01330e70da77157d4b8a852748522346f547dd08c3ec4cf9
-SHA1: b6fa31aa6819e9e459f1fc58a71621a974e348b5
-MD5sum: 3588e64e1b190af185b2e55824f6de0e
+Filename: pool/main/k/kaizian-wallpapers-flexoki-light/kaizian-wallpapers-flexoki-light_0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
+Size: 14841024
+SHA256: ae9d479a4793519dedae2771a15e78046b08dc859ebb657e676482ec23fca233
+SHA1: 00a1b6ab775eb2e13b6afda82379b53c17d7afd2
+MD5sum: 2ec2384f44861d4571eabd62242d9569
 Description: Wallpapers of Kaizian's flexoki-light theme
  The wallpapers of the flexoki-light theme, apart from the theme itself (in
  kaizian-themes), so a changed theme downloads only its own wallpapers.
 Kaizian-Git-Commit: 6eb07a4b66f35d519c62a3b863c56da4038cf37c
 
 Package: kaizian-wallpapers-gruvbox
-Version: 0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13
+Version: 0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 20667
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-wallpapers-gruvbox/kaizian-wallpapers-gruvbox_0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
-Size: 21152960
-SHA256: 4f39b02e96259397971ea51bb9247f6b60aa626085c5c0971b3e7354fc025b3e
-SHA1: 069ec7db8f6f9c794f0f565602487ecf75622c46
-MD5sum: 7d09b96b78cddfdc2dcf4d194ab2f263
+Filename: pool/main/k/kaizian-wallpapers-gruvbox/kaizian-wallpapers-gruvbox_0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
+Size: 21152972
+SHA256: ca49bdf02c22201df9ffc1662545187239672aaa0414dd4275e124f8d51ee1b7
+SHA1: 9ad47c720402dccb91825b08a7c2227246ad9b8c
+MD5sum: 4486e1af091ea2b0b49c725c57088eba
 Description: Wallpapers of Kaizian's gruvbox theme
  The wallpapers of the gruvbox theme, apart from the theme itself (in
  kaizian-themes), so a changed theme downloads only its own wallpapers.
 Kaizian-Git-Commit: 6eb07a4b66f35d519c62a3b863c56da4038cf37c
 
 Package: kaizian-wallpapers-hackerman
-Version: 0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13
+Version: 0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 8105
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-wallpapers-hackerman/kaizian-wallpapers-hackerman_0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
-Size: 8283196
-SHA256: 24472a33fb3c3975d21831a661fd89c47a5b01883c50f962be5cd835fa71f817
-SHA1: d8e4da440c372a2041378879bbe53611aa37971d
-MD5sum: 6faccef5420f56ccf0c5d30f64cbd3ea
+Filename: pool/main/k/kaizian-wallpapers-hackerman/kaizian-wallpapers-hackerman_0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
+Size: 8283184
+SHA256: cfdc87bb055b487ec8c5bc6d5f0190f0d8e09693f49a705354495528a40003fc
+SHA1: 2a40a2396818354380d695337f57e02ba69f6256
+MD5sum: ee1c7d9aa174a59f814a10823300eabe
 Description: Wallpapers of Kaizian's hackerman theme
  The wallpapers of the hackerman theme, apart from the theme itself (in
  kaizian-themes), so a changed theme downloads only its own wallpapers.
 Kaizian-Git-Commit: 6eb07a4b66f35d519c62a3b863c56da4038cf37c
 
 Package: kaizian-wallpapers-jade
-Version: 0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13
+Version: 0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 49804
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-wallpapers-jade/kaizian-wallpapers-jade_0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
-Size: 50876840
-SHA256: ec5f4894d3f813355244a92b9c952ebf29361d9f9ce680fe51bf5c852095112e
-SHA1: f3b26146b13a1bc3454cb9e0d11c783978cd458d
-MD5sum: 86879bb4b871d1bca479419cc8764893
+Filename: pool/main/k/kaizian-wallpapers-jade/kaizian-wallpapers-jade_0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
+Size: 50876628
+SHA256: d1a4c865c4eaa5c89814bb9c5576e98c6e7bae1e530e3f431c8fe272d8737085
+SHA1: fdafaf378e7e466cfe80becf184c72c8206d4b94
+MD5sum: 77d05a28065ed6de74c111c32c8d3c8e
 Description: Wallpapers of Kaizian's jade theme
  The wallpapers of the jade theme, apart from the theme itself (in
  kaizian-themes), so a changed theme downloads only its own wallpapers.
 Kaizian-Git-Commit: 6eb07a4b66f35d519c62a3b863c56da4038cf37c
 
 Package: kaizian-wallpapers-joyful
-Version: 0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13
+Version: 0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 16232
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-wallpapers-joyful/kaizian-wallpapers-joyful_0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
-Size: 16576664
-SHA256: 582c9cc6275e6f5308abbc0d7212e1feefd07a6f71b858e8be6c8bb22d8701ec
-SHA1: eadeb336bd37588283316042834e4f5a6737426b
-MD5sum: a6c317a8fcea936f5ed4bddda10435d8
+Filename: pool/main/k/kaizian-wallpapers-joyful/kaizian-wallpapers-joyful_0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
+Size: 16576656
+SHA256: 155bc17229913db52077d6b42a2fc6d50fc76b047b4e068af1b134640ff1ed0e
+SHA1: 565a9aaa66dfec3d6492bb038d13acd3d665e768
+MD5sum: f583fd63c908767a22dcffa402ad059c
 Description: Wallpapers of Kaizian's joyful theme
  The wallpapers of the joyful theme, apart from the theme itself (in
  kaizian-themes), so a changed theme downloads only its own wallpapers.
 Kaizian-Git-Commit: 6eb07a4b66f35d519c62a3b863c56da4038cf37c
 
 Package: kaizian-wallpapers-kaizian
-Version: 0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13
+Version: 0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 9239
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-wallpapers-kaizian/kaizian-wallpapers-kaizian_0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
-Size: 9446624
-SHA256: 6fa70c81b4e2a7947031814155a3188b45c0b933a276d621efd04bc90ecb1488
-SHA1: 4112bc7b71e3cbda8d937ff11a94da83bb744e3c
-MD5sum: b9cae3f21a329dc3811eadc9ad22f922
+Filename: pool/main/k/kaizian-wallpapers-kaizian/kaizian-wallpapers-kaizian_0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
+Size: 9446620
+SHA256: 4723a753177f121122ae6bd6731abfc81fb4ea8ac45513afa373a760f3a61d2d
+SHA1: 9608b5847c0e4b3f25de250f00f8c317108f0a92
+MD5sum: e204375c327225bd708e012274c02091
 Description: Wallpapers of Kaizian's kaizian theme
  The wallpapers of the kaizian theme, apart from the theme itself (in
  kaizian-themes), so a changed theme downloads only its own wallpapers.
 Kaizian-Git-Commit: 6eb07a4b66f35d519c62a3b863c56da4038cf37c
 
 Package: kaizian-wallpapers-kanagawa
-Version: 0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13
+Version: 0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 16360
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-wallpapers-kanagawa/kaizian-wallpapers-kanagawa_0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
-Size: 16742560
-SHA256: 908b573b2ce8c4229a7c95b2fcb1fc536ef29729eea245d4d8a84727f62482dd
-SHA1: fcc03797919e4171f8c7b721a2571d810d953126
-MD5sum: e7d97352e35e4c6f824751c076ea6dbd
+Filename: pool/main/k/kaizian-wallpapers-kanagawa/kaizian-wallpapers-kanagawa_0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
+Size: 16742556
+SHA256: 459513aa2657ba9134f63064ed12d2a359f064539c5c42cbbada0193be851151
+SHA1: 1d17991c16ffe62b8836e3163612be17bbbc69e2
+MD5sum: c5159d2d4253917f0ed163205a1eb1f8
 Description: Wallpapers of Kaizian's kanagawa theme
  The wallpapers of the kanagawa theme, apart from the theme itself (in
  kaizian-themes), so a changed theme downloads only its own wallpapers.
 Kaizian-Git-Commit: 6eb07a4b66f35d519c62a3b863c56da4038cf37c
 
 Package: kaizian-wallpapers-last-horizon
-Version: 0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13
+Version: 0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 35972
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-wallpapers-last-horizon/kaizian-wallpapers-last-horizon_0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
-Size: 36667516
-SHA256: 1c8ea106927d66942d887c8b63b436064a95cfd580bc8de9c8a51df3efc5d3c1
-SHA1: ce011d94e20fbef4791b548c0e5aeadece84c852
-MD5sum: 158609327594aba47fb9043e001c463d
+Filename: pool/main/k/kaizian-wallpapers-last-horizon/kaizian-wallpapers-last-horizon_0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
+Size: 36667696
+SHA256: 82f53aa8a6f0cce0cb4cca79ea0dc32a8f4c33f0eeccb8f98ada802b07c9b7bc
+SHA1: 3f6c90a67ef048783d8481114627e7cd70a0e473
+MD5sum: b125fb2b7527d523d2b0baacfbd9706a
 Description: Wallpapers of Kaizian's last-horizon theme
  The wallpapers of the last-horizon theme, apart from the theme itself (in
  kaizian-themes), so a changed theme downloads only its own wallpapers.
 Kaizian-Git-Commit: 6eb07a4b66f35d519c62a3b863c56da4038cf37c
 
 Package: kaizian-wallpapers-lupine
-Version: 0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13
+Version: 0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 17164
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-wallpapers-lupine/kaizian-wallpapers-lupine_0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
+Filename: pool/main/k/kaizian-wallpapers-lupine/kaizian-wallpapers-lupine_0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
 Size: 17568040
-SHA256: 1c67e4033b4642e3a578dec7dcdac4daae0c9f1bca742be102dd1ec4275b6ae3
-SHA1: 695cbaac6d65463516bf4aa6d9130a3f636cc344
-MD5sum: 398122159f884d0186011d945f631984
+SHA256: c6b96c65ba9b404ce44ac868d81e171fb42cca500d7a9c9f25b6ecc4412f0b62
+SHA1: 9a6d7816091d6974d68a86a1df94fdda31f5d661
+MD5sum: 86cd8fe11cd870089295f57f3330aba0
 Description: Wallpapers of Kaizian's lupine theme
  The wallpapers of the lupine theme, apart from the theme itself (in
  kaizian-themes), so a changed theme downloads only its own wallpapers.
 Kaizian-Git-Commit: 6eb07a4b66f35d519c62a3b863c56da4038cf37c
 
 Package: kaizian-wallpapers-matte-black
-Version: 0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13
+Version: 0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 15632
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-wallpapers-matte-black/kaizian-wallpapers-matte-black_0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
-Size: 15929776
-SHA256: 15c93516eb5fbe07faabfa077fdafed10b644f1aabb89c062563e78f2fa5fa54
-SHA1: b9eeccad72871c95fe52f4a402f692b8aa110774
-MD5sum: dbfc0c387c4b07f367343c47ac493f17
+Filename: pool/main/k/kaizian-wallpapers-matte-black/kaizian-wallpapers-matte-black_0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
+Size: 15929772
+SHA256: 484b697c9824b679b9d371bcc668c9441db08b6f7147aa381b83f87a6d94a896
+SHA1: 82ccaa991653a2a1f2cb3d5276bef5741b73b1ce
+MD5sum: 9d926d04b1ce386d949b62bc43a6b812
 Description: Wallpapers of Kaizian's matte-black theme
  The wallpapers of the matte-black theme, apart from the theme itself (in
  kaizian-themes), so a changed theme downloads only its own wallpapers.
 Kaizian-Git-Commit: 6eb07a4b66f35d519c62a3b863c56da4038cf37c
 
 Package: kaizian-wallpapers-miasma
-Version: 0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13
+Version: 0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 40791
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-wallpapers-miasma/kaizian-wallpapers-miasma_0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
+Filename: pool/main/k/kaizian-wallpapers-miasma/kaizian-wallpapers-miasma_0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
 Size: 41662640
-SHA256: 0ed4be4aa2ddfe21043c532b2e99a50baf8673e15f77f1c4417ad25c0b441dcf
-SHA1: a0b5af2786f83f1584dfc9eb9c50efa7017ba8df
-MD5sum: 26f90c90f411313b565cf956ec52d46e
+SHA256: d65521b63faa95845b662631d8ee7c0f24e75f5a98b96f347c6a15d4ebeba6f4
+SHA1: 6580c3436405929c2bbb59a2d385f475d83e02b3
+MD5sum: 1254ecdfa311032892330f00b2179895
 Description: Wallpapers of Kaizian's miasma theme
  The wallpapers of the miasma theme, apart from the theme itself (in
  kaizian-themes), so a changed theme downloads only its own wallpapers.
 Kaizian-Git-Commit: 6eb07a4b66f35d519c62a3b863c56da4038cf37c
 
 Package: kaizian-wallpapers-nord
-Version: 0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13
+Version: 0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 21625
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-wallpapers-nord/kaizian-wallpapers-nord_0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
-Size: 22135928
-SHA256: eedafc0693ecc20c96d089186708dbff9833c2969a319accb2e468ec7f67fb5c
-SHA1: b267cb44938f70f376c75e4fd50bc070ac5618a2
-MD5sum: 512c7b5797b8c1fbf7b7a7638efb3009
+Filename: pool/main/k/kaizian-wallpapers-nord/kaizian-wallpapers-nord_0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
+Size: 22135924
+SHA256: b0720663b3afeae16e0f7e45946945792e17954994b286c92979a807f125dd8d
+SHA1: 5d6a1498b7562612069afca6817bb5815b19991c
+MD5sum: 79411d7eb6154ea39164b7e1438c5313
 Description: Wallpapers of Kaizian's nord theme
  The wallpapers of the nord theme, apart from the theme itself (in
  kaizian-themes), so a changed theme downloads only its own wallpapers.
 Kaizian-Git-Commit: 6eb07a4b66f35d519c62a3b863c56da4038cf37c
 
 Package: kaizian-wallpapers-retro-82
-Version: 0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13
+Version: 0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 22951
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-wallpapers-retro-82/kaizian-wallpapers-retro-82_0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
-Size: 23204636
-SHA256: 97e0427c9158b4d9dca05e39fa921402a5f262d5c25b413ddc8f33c4867ea495
-SHA1: 7effccc1f8f4947efb116621d0711a747926aeed
-MD5sum: 24aaa118bbdfd8cc74be042926225e82
+Filename: pool/main/k/kaizian-wallpapers-retro-82/kaizian-wallpapers-retro-82_0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
+Size: 23204608
+SHA256: ec91c75111f0f1c534e93eafec7d9c4a72ac067a01f93720887fbcf9440ace18
+SHA1: c9fa1fb9af63631e650e71a77242517dee6186c4
+MD5sum: cf930f27497c3e68afeedf35620e3814
 Description: Wallpapers of Kaizian's retro-82 theme
  The wallpapers of the retro-82 theme, apart from the theme itself (in
  kaizian-themes), so a changed theme downloads only its own wallpapers.
 Kaizian-Git-Commit: 6eb07a4b66f35d519c62a3b863c56da4038cf37c
 
 Package: kaizian-wallpapers-ristretto
-Version: 0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13
+Version: 0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 42318
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-wallpapers-ristretto/kaizian-wallpapers-ristretto_0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
+Filename: pool/main/k/kaizian-wallpapers-ristretto/kaizian-wallpapers-ristretto_0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
 Size: 43308604
-SHA256: ce73bbd09f05ad59f50e1f384a5ed2e9a2d752ff2c84ff1f063acf8ee769a65a
-SHA1: 05cbf1221782e35071702e5521161197d071b306
-MD5sum: a282f9b9c3030f352558bc5df404193e
+SHA256: 1a23071095d5668eca531de5a60b77ccfe14041b7b5c7d6385f54eb602575a92
+SHA1: 8ca600449b382d972c57e84da8a0d23fa8173162
+MD5sum: 287843faa4647cee6631b84930b2b22c
 Description: Wallpapers of Kaizian's ristretto theme
  The wallpapers of the ristretto theme, apart from the theme itself (in
  kaizian-themes), so a changed theme downloads only its own wallpapers.
 Kaizian-Git-Commit: 6eb07a4b66f35d519c62a3b863c56da4038cf37c
 
 Package: kaizian-wallpapers-rose-pine
-Version: 0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13
+Version: 0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 35734
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-wallpapers-rose-pine/kaizian-wallpapers-rose-pine_0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
-Size: 36370940
-SHA256: 6afa5922a78d74f7f2c3929c20707c1f2ecc927df49d776df194385e0f4f3fa4
-SHA1: 3f89bc38e204933ad074bf89199516a174337b43
-MD5sum: 633d68b3cc4f2118e1fbd04175b0baca
+Filename: pool/main/k/kaizian-wallpapers-rose-pine/kaizian-wallpapers-rose-pine_0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
+Size: 36370944
+SHA256: 82875cf32b4d42e1dc8558e74806d20ceba990720ad23162e046f0b87f159b00
+SHA1: 145748547d6f6231e82b99d2b6160308b90990b2
+MD5sum: 55bb98360832ec8aa0205bac54e54207
 Description: Wallpapers of Kaizian's rose-pine theme
  The wallpapers of the rose-pine theme, apart from the theme itself (in
  kaizian-themes), so a changed theme downloads only its own wallpapers.
 Kaizian-Git-Commit: 6eb07a4b66f35d519c62a3b863c56da4038cf37c
 
 Package: kaizian-wallpapers-scotch
-Version: 0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13
+Version: 0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 27491
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-wallpapers-scotch/kaizian-wallpapers-scotch_0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
-Size: 28144580
-SHA256: c5caa387488b5f583fa88f3e900ac3b4b4dc538a149017e24841fc5f521fcf62
-SHA1: 366e71c7ec85b0f239a4d76202849e1d7672d86d
-MD5sum: 8accbe0a9af088f9d0f24ba1bd177532
+Filename: pool/main/k/kaizian-wallpapers-scotch/kaizian-wallpapers-scotch_0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
+Size: 28144576
+SHA256: 8188f19a9d8cb62e896272603ee98df495ed8bd9845976f47fc5defa1a3e5cc8
+SHA1: 16f6e7b173847edd8ab1baf1496804f7020aeb6e
+MD5sum: 39a82c6fad9a5b89f750b59db14beb01
 Description: Wallpapers of Kaizian's scotch theme
  The wallpapers of the scotch theme, apart from the theme itself (in
  kaizian-themes), so a changed theme downloads only its own wallpapers.
 Kaizian-Git-Commit: 6eb07a4b66f35d519c62a3b863c56da4038cf37c
 
 Package: kaizian-wallpapers-solitude
-Version: 0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13
+Version: 0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 14645
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-wallpapers-solitude/kaizian-wallpapers-solitude_0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
-Size: 14986048
-SHA256: 23b6cbc2c6fe8c4307b0589f2cea0714c630c6081b4e570b2de7652d19fcf940
-SHA1: 73d4822e62cd309b634914cfe74f5d0769d2fae8
-MD5sum: 8278095b800aa8d4276259997ef232d0
+Filename: pool/main/k/kaizian-wallpapers-solitude/kaizian-wallpapers-solitude_0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
+Size: 14986044
+SHA256: 1f27ef5bd72cfd2c049b0d52f3c0b8ab7b0e4f2ae9908b85678d6050ff43d69e
+SHA1: 25d3098ee87521193a76cb94575febbacf47a859
+MD5sum: 933d84ffe14361b89d9de2febc813723
 Description: Wallpapers of Kaizian's solitude theme
  The wallpapers of the solitude theme, apart from the theme itself (in
  kaizian-themes), so a changed theme downloads only its own wallpapers.
 Kaizian-Git-Commit: 6eb07a4b66f35d519c62a3b863c56da4038cf37c
 
 Package: kaizian-wallpapers-vantablack
-Version: 0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13
+Version: 0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 8839
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-wallpapers-vantablack/kaizian-wallpapers-vantablack_0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
-Size: 9010152
-SHA256: 772c56b21c051c07a8e2183e2b546e858b1b3aca9cf521f3767cb254d4499036
-SHA1: 81a996345806013c6211856fefab55e275acb83e
-MD5sum: 4dd955ef77fcd3fe7affcbd443a27b93
+Filename: pool/main/k/kaizian-wallpapers-vantablack/kaizian-wallpapers-vantablack_0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
+Size: 9010136
+SHA256: 88368948f626d6db9c13b084a63d0d1d3be79bb7ee2f8e1ba347e1ae2012b91e
+SHA1: cbbd3be95a0ec24abf343d363f050266b8be4971
+MD5sum: 140df0c562923e7382f97e51666ab0dc
 Description: Wallpapers of Kaizian's vantablack theme
  The wallpapers of the vantablack theme, apart from the theme itself (in
  kaizian-themes), so a changed theme downloads only its own wallpapers.
 Kaizian-Git-Commit: 6eb07a4b66f35d519c62a3b863c56da4038cf37c
 
 Package: kaizian-wallpapers-verdant
-Version: 0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13
+Version: 0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 50288
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-wallpapers-verdant/kaizian-wallpapers-verdant_0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
-Size: 51481368
-SHA256: 553b217f02f1ab541a6845e77273bb5c604fad622d6a9ddc5949db266628ad4e
-SHA1: 01ff4459fdff634f4898f65426ad8d3d3dea69a6
-MD5sum: 812e7b3e17e0379c20519e2fb5c72f1e
+Filename: pool/main/k/kaizian-wallpapers-verdant/kaizian-wallpapers-verdant_0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
+Size: 51481372
+SHA256: 2fc188a84e6c7c86597771f994e65f0946bf52387b963ac5adca582108e78c4a
+SHA1: a269b33dc74ae2c1bec10fc5346edcbbafba33c9
+MD5sum: a2ce77f9fa5e3c2afed9c0c71c6fdf2c
 Description: Wallpapers of Kaizian's verdant theme
  The wallpapers of the verdant theme, apart from the theme itself (in
  kaizian-themes), so a changed theme downloads only its own wallpapers.
 Kaizian-Git-Commit: 6eb07a4b66f35d519c62a3b863c56da4038cf37c
 
 Package: kaizian-wallpapers-white
-Version: 0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13
+Version: 0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 20329
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-wallpapers-white/kaizian-wallpapers-white_0.1.1~alpha+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
-Size: 20738804
-SHA256: 1a0868c0005cb72fe797a39cfa41d6fa797e4449f2ac4cf8705e9ddb207bceb6
-SHA1: a6147a6833fa8df84714a95e0f6a470ef346aa3d
-MD5sum: 6c072efe3870ac5af065474653048219
+Filename: pool/main/k/kaizian-wallpapers-white/kaizian-wallpapers-white_0.5.0~beta+git20261222025944.6eb07a4-1kaizian2~deb13_all.deb
+Size: 20738792
+SHA256: 992c3815c6f085acb865113f05d35d97ff312e36c945feb8750b4def82158405
+SHA1: 83e71296fecd33c7a5ac10adf62e3a3d1afb5932
+MD5sum: 88a46b2e039b846f6e9a6489a79c3c97
 Description: Wallpapers of Kaizian's white theme
  The wallpapers of the white theme, apart from the theme itself (in
  kaizian-themes), so a changed theme downloads only its own wallpapers.
 Kaizian-Git-Commit: 6eb07a4b66f35d519c62a3b863c56da4038cf37c
 
 Package: kaizian-welcome
-Version: 0.1.1~alpha+git20261222045615.13da447-1kaizian2~deb13
+Version: 0.5.0~beta+git20261222045615.13da447-1kaizian2~deb13
 Architecture: all
 Maintainer: Kaizian Maintainers <maintainers@kaizian.invalid>
 Installed-Size: 172
@@ -925,11 +976,11 @@ Depends: quickshell, qml6-module-qtquick, qml6-module-qtquick-layouts, qml6-modu
 Homepage: https://github.com/NobleDoodle/kaizian
 Priority: optional
 Section: x11
-Filename: pool/main/k/kaizian-welcome/kaizian-welcome_0.1.1~alpha+git20261222045615.13da447-1kaizian2~deb13_all.deb
-Size: 37232
-SHA256: 3d3669169f7716471fc070ae6c3156fb88c7e925e10100eebedaedee714103cf
-SHA1: c2ee5608b6341db84f3327c3feaa67ac2c86b9fa
-MD5sum: 087d353c27ba93aa7d6ec91b66334a30
+Filename: pool/main/k/kaizian-welcome/kaizian-welcome_0.5.0~beta+git20261222045615.13da447-1kaizian2~deb13_all.deb
+Size: 37304
+SHA256: 1db3179e6e4cb8d095a79af5d7a6df9911cc4b61d3a80b285ebb3338ccb40e07
+SHA1: 187c1d6bbb99e4241274bbba0eb58f4e32e649a5
+MD5sum: fc5f062a7fb4b9b83672bfc4fdb408b4
 Description: Kaizian's first-login welcome
  Walks a new account through its default apps (browser, terminal, shell,
  editor, AI agent, dictation), run by kaizian-welcome with Quickshell
